@@ -287,8 +287,7 @@ ${header(t, page)}
     ${sec(2, 'aw-h', L.awards, `<ul class="ab2-rows ab3-rows">
         ${AWARDS.map((w) => row(w.year, logoMark(here, w.logo, w.org), w.title[t.lang], `${w.result[t.lang]} · ${w.project[t.lang]}`, w.url)).join('\n        ')}
       </ul>`)}
-    ${sec(3, 'fq-h', L.faq, `<div class="ab3-faq">${a.faq.map((f) => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}</div>`)}
-    ${sec(4, 'pr-h', L.press, `<ul class="ab2-rows ab2-rows--small ab3-rows">
+    ${sec(3, 'pr-h', L.press, `<ul class="ab2-rows ab2-rows--small ab3-rows">
         ${MENTIONS.map((m) => row(m.year, logoMark(here, m.logo, m.outlet, m.mark), m.title[t.lang] || m.title.ro, m.outlet, m.url)).join('\n        ')}
       </ul>`)}
     <p class="ab3-cta">${btn(rel(here, ROUTES.contact[t.lang]), L.cta)}</p>
