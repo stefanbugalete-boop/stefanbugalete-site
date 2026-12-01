@@ -1,5 +1,5 @@
 // Builds the static site into dist/ from content.mjs. Run: node build.mjs (no dependencies).
-import { writeFileSync, mkdirSync, rmSync, existsSync } from 'node:fs';
+import { writeFileSync, mkdirSync, rmSync, existsSync, readdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { SITE, ROUTES, VARIANTS, CATEGORIES, PROJECTS, AWARDS, MENTIONS, T } from './content.mjs';
 
@@ -432,6 +432,14 @@ function write(path, html) {
   const file = join(OUT, path.endsWith('/') ? path + 'index.html' : path);
   mkdirSync(dirname(file), { recursive: true });
   writeFileSync(file, html);
+}
+// remove the pages of projects that are no longer in the list (renamed or removed)
+for (const lang of ['en', 'ro']) {
+  const dir = join(OUT, ROUTES.portfolio[lang]);
+  if (!existsSync(dir)) continue;
+  for (const d of readdirSync(dir, { withFileTypes: true })) {
+    if (d.isDirectory() && !PROJECTS.some((p) => p.slug === d.name)) rmSync(join(dir, d.name), { recursive: true, force: true });
+  }
 }
 for (const lang of ['en', 'ro']) {
   const t = T[lang];
