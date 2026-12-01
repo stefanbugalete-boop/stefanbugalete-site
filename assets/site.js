@@ -139,7 +139,7 @@
         el.setAttribute('aria-invalid', String(!fine)); if (err) err.hidden = fine; if (!fine) bad.push(el);
       }
       if (bad.length) { status.textContent = bad.length === 1 ? form.dataset.errOne : form.dataset.errMany.replace('{n}', bad.length); bad[0].focus(); return; }
-      const v = (id) => form.querySelector('#' + id).value.trim();
+      const v = (id) => (form.querySelector('#' + id) || { value: '' }).value.trim();
       const label = (id) => form.querySelector(`label[for="${id}"]`).textContent;
       const body = ['f-name', 'f-email', 'f-type'].filter((id) => v(id)).map((id) => `${label(id)}: ${v(id)}`).concat(['', v('f-message')]).join('\n');
       const subject = `${form.dataset.subject}${v('f-type') ? ' · ' + v('f-type') : ''} · ${v('f-name')}`;
