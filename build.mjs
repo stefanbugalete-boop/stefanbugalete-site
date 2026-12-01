@@ -397,13 +397,6 @@ function infinite(t, mode, asHome = false) {
   }
   return `${asHome ? head(t, page) : head(t, page).replace('<link rel="canonical"', '<meta name="robots" content="noindex"><link rel="canonical"')}
 <body class="page-home page-inf">
-<div class="loader" aria-hidden="true">
-  <div class="loader__in">
-    <p class="loader__name"><span>ștefan</span>bugalete</p>
-    <p class="loader__sub">Architecture &amp; Design</p>
-    <span class="loader__bar"></span>
-  </div>
-</div>
 ${header(t, page)}
 <main id="main">
   ${body}
@@ -417,7 +410,7 @@ ${header(t, page)}
   </div>
 </main>
 <script>
-// the loader stays until the first photographs are ready (at least 1.2 s for the name, at most 4 s), then the collage appears all at once
+// while the first photographs load only the name shows; then the photographs fade in one after another and the name softens (at least 1.2 s, at most 4 s)
 (function () {
   var html = document.documentElement, start = Date.now(), done = false;
   var imgs = [].slice.call(document.querySelectorAll('.inf-field img, .inf-cols img')).slice(0, 12), left = imgs.length;
