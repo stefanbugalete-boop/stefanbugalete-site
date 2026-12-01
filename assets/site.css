@@ -780,3 +780,7 @@ li:hover .logo-mark img, a:hover .logo-mark img { opacity: 1; filter: none; }
   .ab3-rows .ab2-row__meta { grid-column: 2; }
 }
 .ab3-rows.ab2-rows--small .ab2-row__title { font-size: 1.125rem; font-weight: 500; letter-spacing: -.01em; line-height: 1.3; }
+
+/* Info: a longer biography — the first paragraph as a lead, the rest as one readable column */
+.ab3-h1 { font-weight: 500; font-size: clamp(1.25rem, 1rem + .7vw, 1.6rem); letter-spacing: -.025em; line-height: 1.3; max-width: 34ch; }
+.ab3-bio { grid-template-columns: 1fr; gap: 1.1em; max-width: 62ch; }
