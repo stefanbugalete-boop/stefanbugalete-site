@@ -79,7 +79,7 @@ Poze: https://drive.google.com/drive/folders/1dBcVhvwQm6bid-I2FhlfGYfM21kSdFzW?u
 ---
 
 Nume: Casa Bucur interior
-Nume EN (opțional):
+Nume EN (opțional): Bucur House, Interior
 Categorie: Architecture
 An (opțional): 2024
 Suprafață (opțional): 600 m²
@@ -92,7 +92,7 @@ Poze: https://drive.google.com/drive/folders/1rKzZmU107AQcT-IGMzNupA30XQlzII7s?u
 ---
 
 Nume: Casa Bucur Exterior
-Nume EN (opțional):
+Nume EN (opțional): Bucur House, Exterior
 Categorie: Architecture
 An (opțional): 2024
 Suprafață (opțional): 600 m²
@@ -105,7 +105,7 @@ Poze: https://drive.google.com/drive/folders/1l7acGNN2aM_UgkPdmBdZbjSdKmfov4p2?u
 ---
 
 Nume: Casa pe lac
-Nume EN (opțional):
+Nume EN (opțional): Lake House
 Categorie: Architecture
 An (opțional): 2025
 Suprafață (opțional): 200 m²
@@ -131,7 +131,7 @@ Poze: https://drive.google.com/drive/folders/1U9Sy1GDKIz3Kcy7-WYU0nAealRRuho0i?u
 ---
 
 Nume: Casa M
-Nume EN (opțional):
+Nume EN (opțional): House M
 Categorie: Interior
 An (opțional): 2026
 Suprafață (opțional): 400 m²
@@ -157,7 +157,7 @@ Poze: https://drive.google.com/drive/folders/1ZiQJFc-AvoDKgsUcInREWofqROEqnzN6?u
 ---
 
 Nume: Apartament Icoanei
-Nume EN (opțional):
+Nume EN (opțional): Icoanei Apartment
 Categorie: Interior
 An (opțional): 2026
 Suprafață (opțional): 150 m²
@@ -170,7 +170,7 @@ Poze: https://drive.google.com/drive/folders/1f8RB89TEvERT8Qm1R86kDuDA-QYnY60L?d
 ---
 
 Nume: Casa L.P.
-Nume EN (opțional):
+Nume EN (opțional): House L.P.
 Categorie: Interior
 An (opțional): 2026
 Suprafață (opțional): 500 m²
@@ -183,7 +183,7 @@ Poze: https://drive.google.com/drive/folders/1Cfia5oozVWMbQiARzStCYCCHjZ8kLWHV?d
 ---
 
 Nume: Casa Belbe
-Nume EN (opțional):
+Nume EN (opțional): Belbe House
 Categorie: Interior
 An (opțional): 2024
 Suprafață (opțional): 400 m²
@@ -196,7 +196,7 @@ Poze: https://drive.google.com/drive/folders/1S4L1NDfVvoEvfCXofsQHUt1hvyRe2dCz?d
 ---
 
 Nume: Casa Valerie
-Nume EN (opțional):
+Nume EN (opțional): Valerie House
 Categorie: Interior
 An (opțional): 2025
 Suprafață (opțional): 250 m²
@@ -222,7 +222,7 @@ Poze: https://drive.google.com/drive/folders/1BJZikUI0TgbJibn2wVsaIVF-1yqPq7Ep?d
 ---
 
 Nume: Casa V.
-Nume EN (opțional):
+Nume EN (opțional): House V.
 Categorie: Interior
 An (opțional): 2024
 Suprafață (opțional): 300 m²
@@ -235,7 +235,7 @@ Poze: https://drive.google.com/drive/folders/1-s0TkNsXstiWTc19wNcCEIoaZ0x3cu5q?d
 ---
 
 Nume: Mountain retreat
-Nume EN (opțional):
+Nume EN (opțional): Mountain Retreat
 Categorie: Interior
 An (opțional): 2024
 Suprafață (opțional): 200 m²
@@ -248,7 +248,7 @@ Poze: https://drive.google.com/drive/folders/18GZA96VcoweK6yG3RzF3FRyCA6ESyMrW?u
 ---
 
 Nume: Apartament I.
-Nume EN (opțional):
+Nume EN (opțional): Apartment I.
 Categorie: Interior
 An (opțional): 2025
 Suprafață (opțional): 70 m²
@@ -261,7 +261,7 @@ Poze: https://drive.google.com/drive/folders/16jyk8AtnfJnXVEvm30VvJMInZRqW9-kG?d
 ---
 
 Nume: Apartamente V.
-Nume EN (opțional):
+Nume EN (opțional): Apartments V.
 Categorie: Interior
 An (opțional): 2022
 Suprafață (opțional): 80 m²
@@ -274,7 +274,7 @@ Poze: https://drive.google.com/drive/folders/1V0iMlnRHGkc2apipRfejjOCMtaFE6F2w?u
 ---
 
 Nume: Casa T.
-Nume EN (opțional):
+Nume EN (opțional): House T.
 Categorie: Interior
 An (opțional): 2023
 Suprafață (opțional): 250 m²
@@ -287,7 +287,7 @@ Poze: https://drive.google.com/drive/folders/1hXw9dAqvrCsZAwj2K7PiiwuQLl2akd7t?d
 ---
 
 Nume: Apartament D.U.
-Nume EN (opțional):
+Nume EN (opțional): Apartment D.U.
 Categorie: Interior
 An (opțional): 2024
 Suprafață (opțional): 75 m²
@@ -313,7 +313,7 @@ Poze: https://drive.google.com/drive/folders/1tJtErsGe5uLSTmnwbSx0_faml54DFivH?u
 ---
 
 Nume: Casa H.
-Nume EN (opțional):
+Nume EN (opțional): House H.
 Categorie: Interior
 An (opțional): 2023
 Suprafață (opțional): 250 m²
@@ -339,7 +339,7 @@ Poze: https://drive.google.com/drive/folders/1H3fH5etSbeGJ0GM8oNvDGEfjejzx-UqS?d
 ---
 
 Nume: Penthouse Constanta
-Nume EN (opțional):
+Nume EN (opțional): Penthouse Constanța
 Categorie: Interior
 An (opțional): 2024
 Suprafață (opțional): 250 m²
@@ -365,7 +365,7 @@ Poze: https://drive.google.com/drive/folders/12fOnygvv2yZfKeQJorPlh-5yJIJV-Wsb?u
 ---
 
 Nume: Casa Breazu
-Nume EN (opțional):
+Nume EN (opțional): Breazu House
 Categorie: Interior
 An (opțional): 2025
 Suprafață (opțional): 600 m²
