@@ -1,5 +1,6 @@
 // Builds the static site into dist/ from content.mjs. Run: node build.mjs (no dependencies).
-import { writeFileSync, mkdirSync, rmSync, existsSync, readdirSync } from 'node:fs';
+import { writeFileSync, mkdirSync, rmSync, existsSync, readdirSync, readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { dirname, join } from 'node:path';
 import { SITE, ROUTES, CATEGORIES, PROJECTS, AWARDS, MENTIONS, T } from './content.mjs';
 
@@ -13,7 +14,9 @@ const rel = (from, to) => {
   const depth = from.split('/').filter(Boolean).length;
   return (depth ? '../'.repeat(depth) : './') + to.replace(/^\//, '');
 };
-const asset = (from, file) => rel(from, '/assets/' + file);
+// site.css and site.js carry a short fingerprint of their content (?v=…), so browsers fetch the new file after every update
+const VERSION = Object.fromEntries(['site.css', 'site.js'].map((f) => [f, createHash('sha1').update(readFileSync(join(OUT, 'assets', f))).digest('hex').slice(0, 8)]));
+const asset = (from, file) => rel(from, '/assets/' + file) + (VERSION[file] ? `?v=${VERSION[file]}` : '');
 const img = (from, name, sm) => asset(from, `projects/${name}${sm ? '-sm' : ''}.jpg`);
 const projectPath = (p, lang) => ROUTES.portfolio[lang] + p.slug + '/';
 const catLabel = (id) => CATEGORIES.find((c) => c.id === id).label;
