@@ -1,7 +1,7 @@
 // Builds the static site into dist/ from content.mjs. Run: node build.mjs (no dependencies).
 import { writeFileSync, mkdirSync, rmSync, existsSync, readdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
-import { SITE, ROUTES, VARIANTS, CATEGORIES, PROJECTS, AWARDS, MENTIONS, T } from './content.mjs';
+import { SITE, ROUTES, CATEGORIES, PROJECTS, AWARDS, MENTIONS, T } from './content.mjs';
 
 const OUT = 'dist';
 const BUILT = new Date().toISOString().slice(0, 10);
@@ -248,66 +248,18 @@ ${header(t, page)}
 ${footer(t, page)}`;
 }
 
+// The Info page: the portrait holds still on the left, the facts scroll past on the right.
+// Awards and press are listed row by row, each with its logo.
 function about(t) {
   const a = t.about, here = ROUTES.about[t.lang];
   const page = { path: here, alt: ROUTES.about, title: a.title, description: a.description, nav: 'about', type: 'AboutPage' };
   page.ld = ld(t, page);
-  const [lead, ...rest] = a.bio;
-  const [first, ...last] = SITE.name.split(' ');
-  const L = t.lang === 'ro' ? { bio: 'Biografie', press: 'Apariții și mențiuni' } : { bio: 'Biography', press: 'Press and mentions' };
   const row = (year, logo, title, meta, url) => `<li class="ab2-row ab2-row--logo">
           <span class="ab2-row__year">${esc(year)}</span>
           ${logo}
           <span class="ab2-row__title">${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(title)}</a>` : esc(title)}</span>
           <span class="ab2-row__meta">${esc(meta)}</span>
         </li>`;
-  return `${head(t, page)}
-<body class="page-about">
-${header(t, page)}
-<main id="main">
-  <section class="pf-head ab2-head" aria-labelledby="ab-h">
-    <h1 id="ab-h" class="pf-head__h1" data-enter>${esc(t.nav.about.toLowerCase())}</h1>
-  </section>
-  <section class="ab2-intro" aria-label="${esc(SITE.name)}">
-    <div class="ab2-intro__words">
-      <p class="ab2-name" data-enter><span>${esc(first)}</span><span>${esc(last.join(' '))}</span></p>
-      <p class="ab2-role" data-enter>${esc(a.role)}</p>
-      <p class="ab-lead ab2-lead" data-enter>${esc(lead)}</p>
-    </div>
-    <figure class="ab2-portrait" data-enter>
-      <img src="${asset(here, 'stefan-portrait.jpg')}" width="1066" height="1600" alt="${esc(a.portraitAlt)}" fetchpriority="high">
-    </figure>
-  </section>
-
-  <section class="ab2-sec" aria-labelledby="bio-h">
-    <h2 id="bio-h" class="label ab2-sec__label">${esc(L.bio)}</h2>
-    <div class="ab2-bio">${rest.map((x) => `<p>${esc(x)}</p>`).join('')}</div>
-  </section>
-
-  <section class="ab2-sec" aria-labelledby="aw-h">
-    <h2 id="aw-h" class="label ab2-sec__label">${esc(a.awardsTitle)}</h2>
-    <ul class="ab2-rows">
-        ${AWARDS.map((w) => row(w.year, logoMark(here, w.logo, w.org), w.title[t.lang], `${w.result[t.lang]} · ${w.project[t.lang]}`, w.url)).join('\n        ')}
-    </ul>
-  </section>
-
-  <section class="ab2-sec" aria-labelledby="pr-h">
-    <h2 id="pr-h" class="label ab2-sec__label">${esc(L.press)}</h2>
-    <ul class="ab2-rows ab2-rows--small">
-        ${MENTIONS.map((m) => row(m.year, logoMark(here, m.logo, m.outlet, m.mark), m.title[t.lang] || m.title.ro, m.outlet, m.url)).join('\n        ')}
-    </ul>
-  </section>
-</main>
-${footer(t, page)}`;
-}
-
-// ---------- second version of Info, to compare (noindex, not in the menu) ----------
-const noindex = (html) => html.includes('name="robots"') ? html : html.replace('<link rel="canonical"', '<meta name="robots" content="noindex"><link rel="canonical"');
-
-function aboutV2(t) {
-  const a = t.about, here = VARIANTS.about[t.lang];
-  const page = { path: here, alt: VARIANTS.about, title: a.title, description: a.description, nav: 'about', type: 'AboutPage' };
-  page.ld = '';
   const L = t.lang === 'ro'
     ? { services: 'Servicii', awards: 'Premii', faq: 'Întrebări', press: 'Apariții', offices: 'Iași · București · la distanță', cta: 'Pornește un proiect' }
     : { services: 'Services', awards: 'Awards', faq: 'Questions', press: 'Press', offices: 'Iași · Bucharest · remote', cta: 'Start a project' };
@@ -316,7 +268,7 @@ function aboutV2(t) {
       <h2 id="${id}" class="ab3-sec__h"><span class="ab3-sec__n">${pad(n)}</span>${esc(title)}</h2>
       ${body}
     </section>`;
-  return noindex(`${head(t, page)}
+  return `${head(t, page)}
 <body class="page-about page-about-v2">
 ${header(t, page)}
 <main id="main" class="ab3">
@@ -332,13 +284,17 @@ ${header(t, page)}
       <div class="ab3-bio" data-enter>${a.bio.slice(1).map((x) => `<p>${esc(x)}</p>`).join('')}</div>
     </header>
     ${sec(1, 'sv-h', L.services, `<ol class="ab3-list">${a.services.map((s, i) => `<li><span>${pad(i + 1)}</span>${esc(s)}</li>`).join('')}</ol>`)}
-    ${sec(2, 'aw-h', L.awards, `<ul class="ab3-awards">${AWARDS.map((w) => `<li>${logoMark(here, w.logo, w.org)}<span class="ab3-awards__project">${esc(w.project[t.lang])}</span><span class="ab3-awards__title">${esc(w.title[t.lang])}</span><span class="ab3-awards__meta">${esc(w.result[t.lang])} · ${w.year}</span></li>`).join('')}</ul>`)}
+    ${sec(2, 'aw-h', L.awards, `<ul class="ab2-rows ab3-rows">
+        ${AWARDS.map((w) => row(w.year, logoMark(here, w.logo, w.org), w.title[t.lang], `${w.result[t.lang]} · ${w.project[t.lang]}`, w.url)).join('\n        ')}
+      </ul>`)}
     ${sec(3, 'fq-h', L.faq, `<div class="ab3-faq">${a.faq.map((f) => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}</div>`)}
-    ${sec(4, 'pr-h', L.press, `<ul class="ab3-press">${MENTIONS.map((m) => `<li>${m.url ? `<a href="${esc(m.url)}" target="_blank" rel="noopener">` : '<div>'}${logoMark(here, m.logo, m.outlet, m.mark)}<span class="ab3-press__title">${esc(m.title[t.lang] || m.title.ro)}</span><span class="ab3-press__meta">${esc([m.outlet, m.year].filter(Boolean).join(' · '))}</span>${m.url ? '</a>' : '</div>'}</li>`).join('')}</ul>`)}
+    ${sec(4, 'pr-h', L.press, `<ul class="ab2-rows ab2-rows--small ab3-rows">
+        ${MENTIONS.map((m) => row(m.year, logoMark(here, m.logo, m.outlet, m.mark), m.title[t.lang] || m.title.ro, m.outlet, m.url)).join('\n        ')}
+      </ul>`)}
     <p class="ab3-cta">${btn(rel(here, ROUTES.contact[t.lang]), L.cta)}</p>
   </div>
 </main>
-${footer(t, page)}`);
+${footer(t, page)}`;
 }
 
 // The contact page: a photograph with the invitation on one side, the details and the form on the other.
@@ -454,7 +410,6 @@ for (const lang of ['en', 'ro']) {
   PROJECTS.forEach((p, i) => write(projectPath(p, lang), project(t, p, i)));
   write(ROUTES.about[lang], about(t));
   write(ROUTES.contact[lang], contact(t));
-  write(VARIANTS.about[lang], aboutV2(t));
 }
 
 write('assets/favicon.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="90 85 620 620"><style>path{fill:#1a1815}@media (prefers-color-scheme:dark){path{fill:#eae3d8}}</style><path d="${MARK}"/></svg>`);

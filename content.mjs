@@ -13,11 +13,6 @@ export const SITE = {
   brand: 'Ștefan Bugalete Architecture & Design',
 };
 
-// Alternative version of the Info page, to compare. Not in the menu, not indexed, not in the sitemap.
-export const VARIANTS = {
-  about:   { ro: '/ro/info/v2/',    en: '/info/v2/' },
-};
-
 export const ROUTES = {
   // English is the default language, at the root of the site; Romanian lives under /ro/.
   home:      { ro: '/ro/',         en: '/' },
