@@ -279,7 +279,6 @@ ${header(t, page)}
   <div class="ab3-body">
     <header class="ab3-head">
       <h1 class="pf-head__h1 ab3-title" data-enter>${esc(t.nav.about.toLowerCase())}</h1>
-      <p class="label" data-enter>${esc(SITE.name)} · ${esc(L.offices)}</p>
       <p class="ab3-h1" data-enter>${esc(a.bio[0])}</p>
       <div class="ab3-bio" data-enter>${a.bio.slice(1).map((x) => `<p>${esc(x)}</p>`).join('')}</div>
     </header>
