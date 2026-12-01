@@ -88,11 +88,12 @@ export const AWARDS = [
 // Press and mentions on the Info page. url is optional (leave '' for no link).
 // logo: a file in dist/assets/logos/<logo>.svg or .png; while it is missing, the outlet's name is shown instead.
 export const MENTIONS = [
-  { year: '2026', logo: 'big-see', outlet: 'BIG SEE', title: { ro: 'Onora Clinic, câștigător BIG SEE Interior Design Award 2026', en: 'Onora Clinic, winner of the BIG SEE Interior Design Award 2026' }, url: 'https://bigsee.eu/onora-clinic-by-stefan-bugalete-design-studio/' },
-  { year: '', logo: 'abc', mark: 'aBC', outlet: 'aBC – a Business of Creativity', title: { ro: 'aBC Podcast #3.31: parcursul lui Ștefan Bugalete', en: 'aBC Podcast #3.31: the path of Ștefan Bugalete' }, url: 'https://antreprenoriatcreativ.ro/emisiuni/' },
+  { year: '', logo: 'igloo', outlet: 'igloo', title: { ro: 'O nouă etică a spațiilor medicale: clinica stomatologică Onora', en: 'A new ethic for medical spaces: the Onora dental clinic' }, url: 'https://igloo.ro/o-noua-etica-a-spatiilor-medicale-clinica-stomatologica-onora/' },
+  { year: '', logo: 'igloo', outlet: 'igloo', title: { ro: 'Un apartament cu atmosfera unui hotel de 5 stele', en: 'An apartment with the atmosphere of a five-star hotel' }, url: 'https://igloo.ro/un-apartament-cu-atmosfera-unui-hotel-de-5-stele/' },
   { year: '', logo: 'igloo', outlet: 'igloo', title: { ro: 'Echilibru bine dozat de clasic și modern într-un apartament din Iași', en: 'A well-measured balance of classic and modern in an apartment in Iași' }, url: 'https://igloo.ro/echilibru-bine-dozat-de-clasic-si-modern-intr-un-apartament-din-iasi/' },
-  { year: '2022', logo: 'building-home', mark: 'Building Home', outlet: 'Building HOME', title: { ro: 'Speaker la International Good Living Forum 2022', en: 'Speaker at the International Good Living Forum 2022' }, url: 'https://romaniaconstruieste.ro/eveniment/building-home-2022/' },
-];
+  { year: '', logo: 'abc', mark: 'aBC', outlet: 'aBC – a Business of Creativity', title: { ro: 'aBC Podcast #3.31: parcursul lui Ștefan Bugalete', en: 'aBC Podcast #3.31: the path of Ștefan Bugalete' }, url: 'https://antreprenoriatcreativ.ro/emisiuni/abc-podcast-3-31/' },
+  { year: '', logo: 'oar-iasi', mark: 'OAR Iași', outlet: 'OAR Iași', title: { ro: 'Antreprenoriat creativ: promovare, la OAR Iași', en: 'Creative entrepreneurship: promotion, at OAR Iași' }, url: 'https://oar-iasi.ro/antreprenoriatcreativ-promovare/' },
+]
 
 export const T = {
   ro: {
