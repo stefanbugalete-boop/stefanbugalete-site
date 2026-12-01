@@ -282,11 +282,10 @@ ${header(t, page)}
       <p class="ab3-h1" data-enter>${esc(a.bio[0])}</p>
       <div class="ab3-bio" data-enter>${a.bio.slice(1).map((x) => `<p>${esc(x)}</p>`).join('')}</div>
     </header>
-    ${sec(1, 'sv-h', L.services, `<ol class="ab3-list">${a.services.map((s, i) => `<li><span>${pad(i + 1)}</span>${esc(s)}</li>`).join('')}</ol>`)}
-    ${sec(2, 'aw-h', L.awards, `<ul class="ab2-rows ab3-rows">
+    ${sec(1, 'aw-h', L.awards, `<ul class="ab2-rows ab3-rows">
         ${AWARDS.map((w) => row(w.year, logoMark(here, w.logo, w.org), w.title[t.lang], `${w.result[t.lang]} · ${w.project[t.lang]}`, w.url)).join('\n        ')}
       </ul>`)}
-    ${sec(3, 'pr-h', L.press, `<ul class="ab2-rows ab2-rows--small ab3-rows">
+    ${sec(2, 'pr-h', L.press, `<ul class="ab2-rows ab2-rows--small ab3-rows">
         ${MENTIONS.map((m) => row(m.year, logoMark(here, m.logo, m.outlet, m.mark), m.title[t.lang] || m.title.ro, m.outlet, m.url)).join('\n        ')}
       </ul>`)}
     <p class="ab3-cta">${btn(rel(here, ROUTES.contact[t.lang]), L.cta)}</p>
