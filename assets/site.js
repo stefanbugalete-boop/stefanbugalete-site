@@ -126,7 +126,7 @@
     if (location.hash) apply(location.hash.slice(1), false);
   }
 
-  // ---------- contact form: checks, then opens a prepared email ----------
+  // ---------- contact form: checks, then sends it through send.php (or opens a prepared email) ----------
   const form = document.querySelector('.form');
   if (form) {
     const status = form.querySelector('.form__status');
@@ -140,12 +140,23 @@
       }
       if (bad.length) { status.textContent = bad.length === 1 ? form.dataset.errOne : form.dataset.errMany.replace('{n}', bad.length); bad[0].focus(); return; }
       const v = (id) => (form.querySelector('#' + id) || { value: '' }).value.trim();
-      const label = (id) => form.querySelector(`label[for="${id}"]`).textContent;
-      const body = ['f-name', 'f-email', 'f-type'].filter((id) => v(id)).map((id) => `${label(id)}: ${v(id)}`).concat(['', v('f-message')]).join('\n');
-      const subject = `${form.dataset.subject}${v('f-type') ? ' · ' + v('f-type') : ''} · ${v('f-name')}`;
-      location.href = `mailto:${form.dataset.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-      status.textContent = form.dataset.opened;
+      // if the server cannot send it, the message opens, ready, in the visitor's email app
+      const mailto = () => {
+        const body = [`${v('f-name')} <${v('f-email')}>`, '', v('f-message')].join('\n');
+        location.href = `mailto:${form.dataset.email}?subject=${encodeURIComponent(`${form.dataset.subject} · ${v('f-name')}`)}&body=${encodeURIComponent(body)}`;
+      };
+      const button = form.querySelector('[type="submit"]');
+      button.disabled = true; status.textContent = form.dataset.sending;
+      fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
+        .then((r) => r.json()).then((r) => {
+          if (r.ok) { form.reset(); status.textContent = form.dataset.sent; }
+          else if (r.code === 'invalid') { status.textContent = form.dataset.errMany.replace('{n}', '').trim(); }
+          else throw new Error(r.code);
+        })
+        .catch(() => { status.textContent = form.dataset.failed; mailto(); })
+        .finally(() => { button.disabled = false; });
     });
+    if (/[?&]sent=1/.test(location.search)) status.textContent = form.dataset.sent;
     form.querySelectorAll('input, textarea').forEach((el) => el.addEventListener('input', () => {
       if (el.getAttribute('aria-invalid') === 'true') { el.removeAttribute('aria-invalid'); const err = form.querySelector('#' + el.id + '-err'); if (err) err.hidden = true; }
     }));

@@ -64,12 +64,14 @@
       <div><dt>Instagram</dt><dd><a class="ln" href="https://www.instagram.com/stefan.bugalete/" rel="me noopener" target="_blank">@stefan.bugalete</a></dd></div>
     </dl>
     <p class="label ct3-or">sau completează formularul</p>
-    <form class="form ct-form ct3-form" action="mailto:contact@stefanbugalete.com" method="post" enctype="text/plain" novalidate
-      data-email="contact@stefanbugalete.com" data-subject="Proiect nou" data-opened="Mesajul a fost pregătit în aplicația de email. Adresa directă: contact@stefanbugalete.com." data-err-one="Un câmp trebuie completat." data-err-many="{n} câmpuri trebuie completate.">
+    <form class="form ct-form ct3-form" action="../../send.php" method="post" novalidate
+      data-email="contact@stefanbugalete.com" data-subject="Proiect nou" data-opened="Mesajul a fost pregătit în aplicația de email. Adresa directă: contact@stefanbugalete.com." data-sending="Se trimite…" data-sent="Mulțumesc! Mesajul a fost trimis. Îți răspund pe email." data-failed="Mesajul nu a putut fi trimis de aici, așa că se deschide aplicația de email." data-err-one="Un câmp trebuie completat." data-err-many="{n} câmpuri trebuie completate.">
+      <input type="hidden" name="lang" value="ro">
+      <p class="sr-only" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></p>
       <div class="field ct3-field field--wide"><label for="f-name"><span class="ct3-n">01</span>Nume</label><input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-err"><p class="field__err" id="f-name-err" hidden>Numele lipsește.</p></div>
       <div class="field ct3-field field--wide"><label for="f-email"><span class="ct3-n">02</span>Email</label><input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="f-email-err"><p class="field__err" id="f-email-err" hidden>Adresa de email nu e completă.</p></div>
       <div class="field ct3-field field--wide"><label for="f-message"><span class="ct3-n">03</span>Mesaj</label><textarea id="f-message" name="message" rows="4" required aria-describedby="f-message-err"></textarea><p class="field__err" id="f-message-err" hidden>Mesajul e gol.</p></div>
-      <div class="form__foot"><p class="form__note">Mesajul pleacă din aplicația de email.</p><button class="ct-send" type="submit"><span>Trimite</span><svg class="arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+      <div class="form__foot"><p class="form__note">Mesajul ajunge direct la contact@stefanbugalete.com.</p><button class="ct-send" type="submit"><span>Trimite</span><svg class="arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
       <p class="form__status" role="status" aria-live="polite"></p>
     </form>
   </div>
