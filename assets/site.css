@@ -769,3 +769,14 @@ li:hover .logo-mark img, a:hover .logo-mark img { opacity: 1; filter: none; }
   .ab2-row--logo .logo-mark { grid-column: 2; }
   .ab2-row--logo .ab2-row__title, .ab2-row--logo .ab2-row__meta { grid-column: 2; text-align: left; }
 }
+
+/* Info: awards and press as rows inside the right-hand column; the details sit under the title */
+.ab3-rows .ab2-row--logo { grid-template-columns: 3.5rem 9.5rem minmax(0, 1fr); margin: 0; padding-left: 12px; padding-right: 12px; }
+.ab3-rows .ab2-row__title { font-size: var(--fs-m); }
+.ab3-rows .ab2-row__meta { grid-column: 3; text-align: left; }
+.logo-mark__word { max-width: none; }
+@media (max-width: 860px) {
+  .ab3-rows .ab2-row--logo { grid-template-columns: 3.5rem minmax(0, 1fr); padding-left: 0; padding-right: 0; }
+  .ab3-rows .ab2-row__meta { grid-column: 2; }
+}
+.ab3-rows.ab2-rows--small .ab2-row__title { font-size: 1.125rem; font-weight: 500; letter-spacing: -.01em; line-height: 1.3; }
