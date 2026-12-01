@@ -339,7 +339,6 @@ button { font: inherit; color: inherit; }
   .inf--colaj .inf-item:nth-child(even) { left: auto; right: 4%; }
   .inf-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .inf-col:nth-child(n+3) { display: none; }
-  .inf-cap { opacity: 1; transform: none; }
 }
 
 /* ---------- the entrance: words come out of the dark, once ---------- */
