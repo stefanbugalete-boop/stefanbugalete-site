@@ -323,8 +323,10 @@ ${header(t, page)}
       <div><dt>Instagram</dt><dd><a class="ln" href="${SITE.instagram}" rel="me noopener" target="_blank">${SITE.instagramHandle}</a></dd></div>
     </dl>
     <p class="label ct3-or">${esc(L.or)}</p>
-    <form class="form ct-form ct3-form" action="mailto:${SITE.email}" method="post" enctype="text/plain" novalidate
-      data-email="${SITE.email}" data-subject="${esc(f.subject)}" data-opened="${esc(f.opened)}" data-err-one="${esc(f.errOne)}" data-err-many="${esc(f.errMany)}">
+    <form class="form ct-form ct3-form" action="${rel(here, '/send.php')}" method="post" novalidate
+      data-email="${SITE.email}" data-subject="${esc(f.subject)}" data-opened="${esc(f.opened)}" data-sending="${esc(f.sending)}" data-sent="${esc(f.sent)}" data-failed="${esc(f.failed)}" data-err-one="${esc(f.errOne)}" data-err-many="${esc(f.errMany)}">
+      <input type="hidden" name="lang" value="${t.lang}">
+      <p class="sr-only" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></p>
       ${field('f-name', f.name, '<input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-err">', f.errName, true)}
       ${field('f-email', f.email, '<input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="f-email-err">', f.errEmail, true)}
       ${field('f-message', f.message, '<textarea id="f-message" name="message" rows="4" required aria-describedby="f-message-err"></textarea>', f.errMessage, true)}

@@ -64,12 +64,14 @@
       <div><dt>Instagram</dt><dd><a class="ln" href="https://www.instagram.com/stefan.bugalete/" rel="me noopener" target="_blank">@stefan.bugalete</a></dd></div>
     </dl>
     <p class="label ct3-or">or fill in the form</p>
-    <form class="form ct-form ct3-form" action="mailto:contact@stefanbugalete.com" method="post" enctype="text/plain" novalidate
-      data-email="contact@stefanbugalete.com" data-subject="New project" data-opened="The message has been prepared in the email app. Direct address: contact@stefanbugalete.com." data-err-one="One field needs attention." data-err-many="{n} fields need attention.">
+    <form class="form ct-form ct3-form" action="../send.php" method="post" novalidate
+      data-email="contact@stefanbugalete.com" data-subject="New project" data-opened="The message has been prepared in the email app. Direct address: contact@stefanbugalete.com." data-sending="Sending…" data-sent="Thank you, your message has been sent. I will reply by email." data-failed="The message could not be sent from here, so your email app will open instead." data-err-one="One field needs attention." data-err-many="{n} fields need attention.">
+      <input type="hidden" name="lang" value="en">
+      <p class="sr-only" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></p>
       <div class="field ct3-field field--wide"><label for="f-name"><span class="ct3-n">01</span>Name</label><input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-err"><p class="field__err" id="f-name-err" hidden>Name is missing.</p></div>
       <div class="field ct3-field field--wide"><label for="f-email"><span class="ct3-n">02</span>Email</label><input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="f-email-err"><p class="field__err" id="f-email-err" hidden>The email address is incomplete.</p></div>
       <div class="field ct3-field field--wide"><label for="f-message"><span class="ct3-n">03</span>Message</label><textarea id="f-message" name="message" rows="4" required aria-describedby="f-message-err"></textarea><p class="field__err" id="f-message-err" hidden>The message is empty.</p></div>
-      <div class="form__foot"><p class="form__note">The message is sent from the email app.</p><button class="ct-send" type="submit"><span>Send</span><svg class="arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+      <div class="form__foot"><p class="form__note">Your message goes straight to contact@stefanbugalete.com.</p><button class="ct-send" type="submit"><span>Send</span><svg class="arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
       <p class="form__status" role="status" aria-live="polite"></p>
     </form>
   </div>
