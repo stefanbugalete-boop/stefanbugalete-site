@@ -152,7 +152,7 @@
       data.delete('redirect');
       fetch(form.action, { method: 'POST', body: data, headers: { Accept: 'application/json' } })
         .then((r) => r.json()).then((r) => {
-          if (r.success) { form.reset(); status.textContent = form.dataset.sent; }
+          if (r.success || r.ok) { form.reset(); status.textContent = form.dataset.sent; }
           else throw new Error(r.message || 'not sent');
         })
         .catch(() => { status.textContent = form.dataset.failed; mailto(); })
