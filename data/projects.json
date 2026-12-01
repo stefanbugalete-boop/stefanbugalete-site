@@ -8,12 +8,15 @@
       "en": "Velvet Clinic"
     },
     "summary": {
-      "ro": "",
-      "en": ""
+      "ro": "O clinică de înfrumusețare gândită ca un refugiu. Pereții se rotunjesc, furnirul și marmura îmbracă spațiul, iar fiecare încăpere oferă intimitate: un loc protejat, privat și primitor.",
+      "en": "A beauty clinic conceived as a refuge. Walls curve, wood veneer and marble wrap the space, and every room offers privacy: a sheltered, intimate and welcoming place."
     },
     "year": "2025",
-    "area": "",
-    "place": "",
+    "area": "300 m²",
+    "place": {
+      "ro": "Iași",
+      "en": "Iași"
+    },
     "images": [
       "velvet-clinic-1",
       "velvet-clinic-2",
@@ -46,12 +49,15 @@
       "en": "Onora Clinic"
     },
     "summary": {
-      "ro": "",
-      "en": ""
+      "ro": "O clinică stomatologică în care formele curbe și organice înlocuiesc rigiditatea obișnuită a spațiilor medicale. Un interior curat și minimalist, dar cald, în care pacientul se simte în largul lui.",
+      "en": "A dental clinic where curved, organic forms replace the usual rigidity of medical spaces. A clean, minimal interior that still feels warm, where patients are at ease."
     },
     "year": "2025",
-    "area": "",
-    "place": "",
+    "area": "200 m²",
+    "place": {
+      "ro": "Iași",
+      "en": "Iași"
+    },
     "images": [
       "onora-clinic-1",
       "onora-clinic-2",
@@ -84,12 +90,15 @@
       "en": "Opera Dental"
     },
     "summary": {
-      "ro": "",
-      "en": ""
+      "ro": "Clinică stomatologică în care formele curbe și organice dau ritm spațiului. Lemnul și metalul periat aramiu aduc căldură unui interior curat și minimalist.",
+      "en": "A dental clinic where curved, organic forms set the rhythm of the space. Wood and brushed copper-toned metal bring warmth to a clean, minimal interior."
     },
     "year": "2025",
-    "area": "",
-    "place": "",
+    "area": "300 m²",
+    "place": {
+      "ro": "București",
+      "en": "Bucharest"
+    },
     "images": [
       "opera-dental-1",
       "opera-dental-2",
@@ -113,12 +122,15 @@
       "en": "Maison Peau"
     },
     "summary": {
-      "ro": "",
-      "en": ""
+      "ro": "O clinică de înfrumusețare cu personalitate. Culoarea și piesele statement construiesc o experiență memorabilă încă de la intrare.",
+      "en": "A beauty clinic with character. Colour and statement pieces shape a memorable experience from the moment you walk in."
     },
     "year": "2026",
-    "area": "",
-    "place": "",
+    "area": "200 m²",
+    "place": {
+      "ro": "București",
+      "en": "Bucharest"
+    },
     "images": [
       "maison-peau-1",
       "maison-peau-2",
@@ -149,12 +161,15 @@
       "en": "Kalipso Events"
     },
     "summary": {
-      "ro": "",
-      "en": ""
+      "ro": "Sală de evenimente gândită în jurul peisajului. Fațadele vitrate deschid interiorul către natură și o aduc în centrul fiecărui eveniment.",
+      "en": "An events venue designed around its landscape. Glazed façades open the interior to nature and bring it to the heart of every event."
     },
     "year": "2024",
-    "area": "",
-    "place": "",
+    "area": "1200 m²",
+    "place": {
+      "ro": "Iași",
+      "en": "Iași"
+    },
     "images": [
       "kalipso-events-1",
       "kalipso-events-2",
@@ -177,12 +192,15 @@
       "en": "Casa Bucur interior"
     },
     "summary": {
-      "ro": "",
-      "en": ""
+      "ro": "Interiorul unei case de vacanță deschise către natură. Lemnul, ceramica și piatra, materiale autentice și onest folosite, creează un spațiu cald, legat de peisajul din jur.",
+      "en": "The interior of a holiday house open to nature. Wood, ceramics and stone, authentic materials used honestly, create a warm space tied to the surrounding landscape."
     },
     "year": "2024",
-    "area": "",
-    "place": "",
+    "area": "600 m²",
+    "place": {
+      "ro": "Suceava",
+      "en": "Suceava"
+    },
     "images": [
       "casa-bucur-interior-1",
       "casa-bucur-interior-2",
@@ -201,9 +219,7 @@
       "casa-bucur-interior-15",
       "casa-bucur-interior-16",
       "casa-bucur-interior-17",
-      "casa-bucur-interior-18",
-      "casa-bucur-interior-19",
-      "casa-bucur-interior-20"
+      "casa-bucur-interior-18"
     ]
   },
   {
@@ -215,12 +231,15 @@
       "en": "Casa Bucur Exterior"
     },
     "summary": {
-      "ro": "",
-      "en": ""
+      "ro": "O casă de vacanță care se deschide către natură. Arhitectura folosește materiale autentice, lemn, ceramică și piatră, pentru a se așeza firesc în peisaj.",
+      "en": "A holiday house that opens onto nature. Its architecture uses authentic materials, wood, ceramics and stone, to sit naturally in the landscape."
     },
     "year": "2024",
-    "area": "",
-    "place": "",
+    "area": "600 m²",
+    "place": {
+      "ro": "Suceava",
+      "en": "Suceava"
+    },
     "images": [
       "casa-bucur-exterior-1",
       "casa-bucur-exterior-2",
@@ -240,12 +259,15 @@
       "en": "Casa pe lac"
     },
     "summary": {
-      "ro": "",
-      "en": ""
+      "ro": "Locuință unifamilială pe un singur nivel, orientată către lac. Toate spațiile de zi se deschid spre apă, pentru o viață trăită aproape de peisaj.",
+      "en": "A single-storey family home oriented towards the lake. The living spaces open onto the water, for a life lived close to the landscape."
     },
     "year": "2025",
-    "area": "",
-    "place": "",
+    "area": "200 m²",
+    "place": {
+      "ro": "Suceava",
+      "en": "Suceava"
+    },
     "images": [
       "casa-pe-lac-1",
       "casa-pe-lac-2",
@@ -253,7 +275,8 @@
       "casa-pe-lac-4",
       "casa-pe-lac-5",
       "casa-pe-lac-6",
-      "casa-pe-lac-7"
+      "casa-pe-lac-7",
+      "casa-pe-lac-8"
     ]
   },
   {
@@ -265,13 +288,17 @@
       "en": "Rosiori Apartments"
     },
     "summary": {
-      "ro": "",
-      "en": ""
+      "ro": "Bloc boutique de apartamente în centrul Iașului. Arhitectura pornește din interior: fiecare apartament a fost gândit mai întâi funcțional, iar clădirea s-a construit în jurul lui.",
+      "en": "A boutique apartment building in the centre of Iași. The architecture starts from within: each apartment was planned first, and the building grew around it."
     },
     "year": "2026",
-    "area": "",
-    "place": "",
+    "area": "1200 m²",
+    "place": {
+      "ro": "Iași",
+      "en": "Iași"
+    },
     "images": [
+      "rosiori-apartments-1",
       "rosiori-apartments-8",
       "rosiori-apartments-9",
       "rosiori-apartments-11",
@@ -288,12 +315,15 @@
       "en": "Casa M"
     },
     "summary": {
-      "ro": "",
-      "en": ""
+      "ro": "O casă pe un singur nivel, în tonuri calde și neutre. Deschiderile mari și liniile curate lasă lumina să definească fiecare spațiu.",
+      "en": "A single-storey house in warm, neutral tones. Large openings and clean lines let light define every space."
     },
     "year": "2026",
-    "area": "",
-    "place": "",
+    "area": "400 m²",
+    "place": {
+      "ro": "Iași",
+      "en": "Iași"
+    },
     "images": [
       "casa-m-1",
       "casa-m-2",
@@ -326,12 +356,15 @@
       "en": "Penthouse R"
     },
     "summary": {
-      "ro": "",
-      "en": ""
+      "ro": "Un penthouse luminos, organizat în jurul unui living pe două niveluri, care dă întregului spațiu amploare și aer.",
+      "en": "A bright penthouse organised around a double-height living room that gives the whole space scale and air."
     },
     "year": "2025",
-    "area": "",
-    "place": "",
+    "area": "120 m²",
+    "place": {
+      "ro": "București",
+      "en": "Bucharest"
+    },
     "images": [
       "penthouse-r-1",
       "penthouse-r-2",
@@ -358,12 +391,15 @@
       "en": "Apartament Icoanei"
     },
     "summary": {
-      "ro": "",
-      "en": ""
+      "ro": "Un apartament cu funcțiunea regândită de la zero, pentru fluxuri firești de zi cu zi. Formele curbe și organice se întâlnesc cu materiale naturale precum marmura și furnirul.",
+      "en": "An apartment replanned from the ground up for an easy daily flow. Curved, organic forms meet natural materials such as marble and wood veneer."
     },
     "year": "2026",
-    "area": "",
-    "place": "",
+    "area": "150 m²",
+    "place": {
+      "ro": "București",
+      "en": "Bucharest"
+    },
     "images": [
       "apartament-icoanei-1",
       "apartament-icoanei-2",
@@ -389,12 +425,15 @@
       "en": "Casa L.P."
     },
     "summary": {
-      "ro": "",
-      "en": ""
+      "ro": "O casă contemporană cu deschideri generoase. Paleta de culori calde și estompate creează un interior liniștit, actual și ușor de locuit.",
+      "en": "A contemporary house with generous openings. A palette of warm, muted colours makes for a calm, current interior that is easy to live in."
     },
     "year": "2026",
-    "area": "",
-    "place": "",
+    "area": "500 m²",
+    "place": {
+      "ro": "București",
+      "en": "Bucharest"
+    },
     "images": [
       "casa-l-p-1",
       "casa-l-p-2",
@@ -424,12 +463,15 @@
       "en": "Casa Belbe"
     },
     "summary": {
-      "ro": "",
-      "en": ""
+      "ro": "Interior contemporan, cu deschideri mari către exterior. Culorile calde și estompate dau spațiului echilibru și căldură.",
+      "en": "A contemporary interior with large openings to the outside. Warm, muted colours give the space balance and warmth."
     },
     "year": "2024",
-    "area": "",
-    "place": "",
+    "area": "400 m²",
+    "place": {
+      "ro": "Satu Mare",
+      "en": "Satu Mare"
+    },
     "images": [
       "casa-belbe-1",
       "casa-belbe-2",
@@ -454,12 +496,15 @@
       "en": "Casa Valerie"
     },
     "summary": {
-      "ro": "",
-      "en": ""
+      "ro": "Un interior luminos și moale, în culori deschise. Formele rotunjite și profilele decorative reinterpretează eleganța neoclasică într-o cheie actuală.",
+      "en": "A bright, soft interior in light colours. Rounded forms and decorative mouldings reinterpret neoclassical elegance in a contemporary key."
     },
     "year": "2025",
-    "area": "",
-    "place": "",
+    "area": "250 m²",
+    "place": {
+      "ro": "București",
+      "en": "Bucharest"
+    },
     "images": [
       "casa-valerie-1",
       "casa-valerie-2",
@@ -478,6 +523,41 @@
     ]
   },
   {
+    "slug": "apartment-m",
+    "placeholder": false,
+    "category": "interior",
+    "title": {
+      "ro": "Apartment M.",
+      "en": "Apartment M."
+    },
+    "summary": {
+      "ro": "Un apartament renovat, în care profilele decorative de inspirație neoclasică dau caracter și rafinament spațiului.",
+      "en": "A renovated apartment where neoclassical decorative mouldings bring character and refinement to the space."
+    },
+    "year": "2024",
+    "area": "80 m²",
+    "place": {
+      "ro": "Iași",
+      "en": "Iași"
+    },
+    "images": [
+      "apartment-m-1",
+      "apartment-m-2",
+      "apartment-m-3",
+      "apartment-m-4",
+      "apartment-m-5",
+      "apartment-m-6",
+      "apartment-m-7",
+      "apartment-m-8",
+      "apartment-m-9",
+      "apartment-m-10",
+      "apartment-m-11",
+      "apartment-m-12",
+      "apartment-m-13",
+      "apartment-m-14"
+    ]
+  },
+  {
     "slug": "casa-v",
     "placeholder": false,
     "category": "interior",
@@ -486,12 +566,15 @@
       "en": "Casa V."
     },
     "summary": {
-      "ro": "",
-      "en": ""
+      "ro": "Casă cu arhitectură modernă, gândită pentru o familie de șase persoane. Interiorul, în culori estompate, îmbină confortul zilnic cu un design atent.",
+      "en": "A modern house designed for a family of six. Its interior, in muted colours, combines everyday comfort with careful design."
     },
     "year": "2024",
-    "area": "",
-    "place": "",
+    "area": "300 m²",
+    "place": {
+      "ro": "Suceava",
+      "en": "Suceava"
+    },
     "images": [
       "casa-v-1",
       "casa-v-2",
@@ -517,12 +600,15 @@
       "en": "Mountain retreat"
     },
     "summary": {
-      "ro": "",
-      "en": ""
+      "ro": "Un refugiu la munte, cu spații larg vitrate care aduc peisajul în casă. Interiorul preia tema muntelui și o traduce într-un limbaj contemporan.",
+      "en": "A mountain retreat whose generously glazed rooms bring the landscape indoors. The interior takes up the mountain theme and translates it into a contemporary language."
     },
     "year": "2024",
-    "area": "",
-    "place": "",
+    "area": "200 m²",
+    "place": {
+      "ro": "Bușteni",
+      "en": "Bușteni"
+    },
     "images": [
       "mountain-retreat-1",
       "mountain-retreat-2",
@@ -539,9 +625,7 @@
       "mountain-retreat-13",
       "mountain-retreat-14",
       "mountain-retreat-15",
-      "mountain-retreat-16",
-      "mountain-retreat-17",
-      "mountain-retreat-18"
+      "mountain-retreat-16"
     ]
   },
   {
@@ -553,12 +637,15 @@
       "en": "Apartament I."
     },
     "summary": {
-      "ro": "",
-      "en": ""
+      "ro": "Un apartament modern și actual, gândit pentru un cuplu tânăr și pentru ritmul vieții lor de zi cu zi.",
+      "en": "A modern, contemporary apartment designed for a young couple and the rhythm of their daily life."
     },
     "year": "2025",
-    "area": "",
-    "place": "",
+    "area": "70 m²",
+    "place": {
+      "ro": "Oradea",
+      "en": "Oradea"
+    },
     "images": [
       "apartament-i-1",
       "apartament-i-2",
@@ -582,12 +669,15 @@
       "en": "Apartamente V."
     },
     "summary": {
-      "ro": "",
-      "en": ""
+      "ro": "Un apartament modern pentru un cuplu tânăr, cu un design actual și spații gândite pentru viața de zi cu zi.",
+      "en": "A modern apartment for a young couple, with a contemporary design and spaces planned for everyday life."
     },
     "year": "2022",
-    "area": "",
-    "place": "",
+    "area": "80 m²",
+    "place": {
+      "ro": "Iași",
+      "en": "Iași"
+    },
     "images": [
       "apartamente-v-1",
       "apartamente-v-2",
@@ -599,40 +689,201 @@
       "apartamente-v-8",
       "apartamente-v-9",
       "apartamente-v-10",
-      "apartamente-v-11"
+      "apartamente-v-11",
+      "apartamente-v-12",
+      "apartamente-v-13",
+      "apartamente-v-14",
+      "apartamente-v-15"
     ]
   },
   {
-    "slug": "casa-voin",
+    "slug": "casa-t",
     "placeholder": false,
     "category": "interior",
     "title": {
-      "ro": "Casa Voin",
-      "en": "Casa Voin"
+      "ro": "Casa T.",
+      "en": "Casa T."
     },
     "summary": {
-      "ro": "",
-      "en": ""
+      "ro": "Casă cu arhitectură modernă pentru o familie. Bucătăria, zona de dining și livingul se întâlnesc într-un singur spațiu deschis, în culori estompate.",
+      "en": "A modern house for a family. Kitchen, dining and living come together in one open space, in muted colours."
     },
     "year": "2023",
-    "area": "",
-    "place": "",
+    "area": "250 m²",
+    "place": {
+      "ro": "Timișoara",
+      "en": "Timișoara"
+    },
     "images": [
-      "casa-voin-1",
-      "casa-voin-2",
-      "casa-voin-3",
-      "casa-voin-4",
-      "casa-voin-5",
-      "casa-voin-6",
-      "casa-voin-7",
-      "casa-voin-8",
-      "casa-voin-9",
-      "casa-voin-10",
-      "casa-voin-11",
-      "casa-voin-12",
-      "casa-voin-13",
-      "casa-voin-14",
-      "casa-voin-15"
+      "casa-t-1",
+      "casa-t-2",
+      "casa-t-3",
+      "casa-t-4",
+      "casa-t-5",
+      "casa-t-6",
+      "casa-t-7",
+      "casa-t-8",
+      "casa-t-9",
+      "casa-t-10",
+      "casa-t-11",
+      "casa-t-12",
+      "casa-t-13",
+      "casa-t-14",
+      "casa-t-15"
+    ]
+  },
+  {
+    "slug": "apartament-d-u",
+    "placeholder": false,
+    "category": "interior",
+    "title": {
+      "ro": "Apartament D.U.",
+      "en": "Apartament D.U."
+    },
+    "summary": {
+      "ro": "Un apartament de familie cu linii moderne și curate. Gama de culori închise dă spațiului profunzime și o atmosferă intimă.",
+      "en": "A family apartment with clean, modern lines. A palette of dark colours gives the space depth and an intimate atmosphere."
+    },
+    "year": "2024",
+    "area": "75 m²",
+    "place": {
+      "ro": "Oradea",
+      "en": "Oradea"
+    },
+    "images": [
+      "apartament-d-u-1",
+      "apartament-d-u-2",
+      "apartament-d-u-3",
+      "apartament-d-u-4",
+      "apartament-d-u-5",
+      "apartament-d-u-6",
+      "apartament-d-u-7",
+      "apartament-d-u-8",
+      "apartament-d-u-9",
+      "apartament-d-u-10",
+      "apartament-d-u-11",
+      "apartament-d-u-12",
+      "apartament-d-u-13",
+      "apartament-d-u-14",
+      "apartament-d-u-15",
+      "apartament-d-u-16"
+    ]
+  },
+  {
+    "slug": "cannfield-gardens",
+    "placeholder": false,
+    "category": "interior",
+    "title": {
+      "ro": "Cannfield Gardens",
+      "en": "Cannfield Gardens"
+    },
+    "summary": {
+      "ro": "Un apartament de familie în Londra, în care rafinamentul neoclasic se întâlnește cu piese statement alese cu atenție.",
+      "en": "A family apartment in London, where neoclassical refinement meets carefully chosen statement pieces."
+    },
+    "year": "2023",
+    "area": "110 m²",
+    "place": {
+      "ro": "Londra",
+      "en": "London"
+    },
+    "images": [
+      "cannfield-gardens-1",
+      "cannfield-gardens-2",
+      "cannfield-gardens-3",
+      "cannfield-gardens-4",
+      "cannfield-gardens-5",
+      "cannfield-gardens-6",
+      "cannfield-gardens-7",
+      "cannfield-gardens-8",
+      "cannfield-gardens-9",
+      "cannfield-gardens-10",
+      "cannfield-gardens-11",
+      "cannfield-gardens-12",
+      "cannfield-gardens-13",
+      "cannfield-gardens-14"
+    ]
+  },
+  {
+    "slug": "casa-h",
+    "placeholder": false,
+    "category": "interior",
+    "title": {
+      "ro": "Casa H.",
+      "en": "Casa H."
+    },
+    "summary": {
+      "ro": "Casă cu arhitectură modernă, gândită pentru o familie de patru persoane. Interiorul, în culori neutre, pune accent pe un design atent și ușor de trăit.",
+      "en": "A modern house designed for a family of four. Its interior, in neutral colours, focuses on careful design that is easy to live with."
+    },
+    "year": "2023",
+    "area": "250 m²",
+    "place": {
+      "ro": "Huși",
+      "en": "Huși"
+    },
+    "images": [
+      "casa-h-1",
+      "casa-h-2",
+      "casa-h-3",
+      "casa-h-4",
+      "casa-h-5",
+      "casa-h-6",
+      "casa-h-7",
+      "casa-h-8",
+      "casa-h-9",
+      "casa-h-10",
+      "casa-h-11",
+      "casa-h-12",
+      "casa-h-13",
+      "casa-h-14",
+      "casa-h-15",
+      "casa-h-16",
+      "casa-h-17",
+      "casa-h-18",
+      "casa-h-19",
+      "casa-h-20"
+    ]
+  },
+  {
+    "slug": "penthouse-d",
+    "placeholder": false,
+    "category": "interior",
+    "title": {
+      "ro": "Penthouse D.",
+      "en": "Penthouse D."
+    },
+    "summary": {
+      "ro": "Un penthouse cu o notă de eleganță. Culorile îndrăznețe și piesele statement dau fiecărei încăperi personalitate.",
+      "en": "A penthouse with a touch of elegance. Bold colours and statement pieces give every room its own personality."
+    },
+    "year": "2024",
+    "area": "400 m²",
+    "place": {
+      "ro": "București",
+      "en": "Bucharest"
+    },
+    "images": [
+      "penthouse-d-1",
+      "penthouse-d-2",
+      "penthouse-d-3",
+      "penthouse-d-4",
+      "penthouse-d-5",
+      "penthouse-d-6",
+      "penthouse-d-7",
+      "penthouse-d-8",
+      "penthouse-d-9",
+      "penthouse-d-10",
+      "penthouse-d-11",
+      "penthouse-d-12",
+      "penthouse-d-13",
+      "penthouse-d-14",
+      "penthouse-d-15",
+      "penthouse-d-16",
+      "penthouse-d-17",
+      "penthouse-d-18",
+      "penthouse-d-19",
+      "penthouse-d-20"
     ]
   },
   {
@@ -644,12 +895,15 @@
       "en": "Penthouse Constanta"
     },
     "summary": {
-      "ro": "",
-      "en": ""
+      "ro": "Penthouse cu o notă de eleganță, în care culorile îndrăznețe și piesele statement construiesc un interior cu personalitate.",
+      "en": "A penthouse with a touch of elegance, where bold colours and statement pieces build an interior full of character."
     },
     "year": "2024",
-    "area": "",
-    "place": "",
+    "area": "250 m²",
+    "place": {
+      "ro": "Constanța",
+      "en": "Constanța"
+    },
     "images": [
       "penthouse-constanta-1",
       "penthouse-constanta-2",
@@ -682,12 +936,15 @@
       "en": "Ghiuzan"
     },
     "summary": {
-      "ro": "",
-      "en": ""
+      "ro": "Casă pentru o familie de patru persoane, organizată în jurul unui living deschis. Diningul ocupă centrul atenției, iar zonele de relaxare, de citit și lounge completează viața de zi cu zi.",
+      "en": "A house for a family of four, organised around an open-plan living area. The dining space takes centre stage, while reading and lounge corners round out everyday life."
     },
     "year": "2025",
-    "area": "",
-    "place": "",
+    "area": "250 m²",
+    "place": {
+      "ro": "Roman",
+      "en": "Roman"
+    },
     "images": [
       "ghiuzan-1",
       "ghiuzan-2",
@@ -705,45 +962,51 @@
       "ghiuzan-14",
       "ghiuzan-15",
       "ghiuzan-16",
-      "ghiuzan-17"
+      "ghiuzan-17",
+      "ghiuzan-18",
+      "ghiuzan-19",
+      "ghiuzan-20"
     ]
   },
   {
-    "slug": "luta-breazu",
+    "slug": "casa-breazu",
     "placeholder": false,
     "category": "interior",
     "title": {
-      "ro": "Luta Breazu",
-      "en": "Luta Breazu"
+      "ro": "Casa Breazu",
+      "en": "Casa Breazu"
     },
     "summary": {
-      "ro": "",
-      "en": ""
+      "ro": "O casă pe trei niveluri, cu forme moderne, living generos, mai multe dormitoare și o zonă de cinema.",
+      "en": "A three-storey house with modern forms, a generous living room, several bedrooms and a home cinema."
     },
     "year": "2025",
-    "area": "",
-    "place": "",
+    "area": "600 m²",
+    "place": {
+      "ro": "Iași",
+      "en": "Iași"
+    },
     "images": [
-      "luta-breazu-1",
-      "luta-breazu-2",
-      "luta-breazu-3",
-      "luta-breazu-4",
-      "luta-breazu-5",
-      "luta-breazu-6",
-      "luta-breazu-7",
-      "luta-breazu-8",
-      "luta-breazu-9",
-      "luta-breazu-10",
-      "luta-breazu-11",
-      "luta-breazu-12",
-      "luta-breazu-13",
-      "luta-breazu-14",
-      "luta-breazu-15",
-      "luta-breazu-16",
-      "luta-breazu-17",
-      "luta-breazu-18",
-      "luta-breazu-19",
-      "luta-breazu-20"
+      "casa-breazu-1",
+      "casa-breazu-2",
+      "casa-breazu-3",
+      "casa-breazu-4",
+      "casa-breazu-5",
+      "casa-breazu-6",
+      "casa-breazu-7",
+      "casa-breazu-8",
+      "casa-breazu-9",
+      "casa-breazu-10",
+      "casa-breazu-11",
+      "casa-breazu-12",
+      "casa-breazu-13",
+      "casa-breazu-14",
+      "casa-breazu-15",
+      "casa-breazu-16",
+      "casa-breazu-17",
+      "casa-breazu-18",
+      "casa-breazu-19",
+      "casa-breazu-20"
     ]
   }
 ]
