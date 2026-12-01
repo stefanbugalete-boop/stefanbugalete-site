@@ -75,24 +75,28 @@ export const PROJECTS = imported.length ? imported : MOCK_PROJECTS;
 
 export const AWARDS = [
   {
-    year: '2026',
+    year: '2026', logo: 'big-see', org: 'BIG SEE',
     title: { ro: 'BIG SEE Interior Design Award 2026', en: 'BIG SEE Interior Design Award 2026' },
     result: { ro: 'Câștigător, Civic Interiors', en: 'Winner, Civic Interiors' },
     project: { ro: 'Clinica Onora', en: 'Onora Clinic' },
+    url: 'https://bigsee.eu/onora-clinic-by-stefan-bugalete-design-studio/',
   },
   {
-    year: '2026',
+    year: '2026', logo: 'ram', org: 'RAM',
     title: { ro: 'RAM 2026', en: 'RAM 2026' },
     result: { ro: 'Young Vision Award', en: 'Young Vision Award' },
     project: { ro: 'Clinica Velvet', en: 'Velvet Clinic' },
+    url: '',
   },
 ];
 
-// Press and mentions on the Info page. PLACEHOLDERS: replace with real articles, interviews, publications.
-// url is optional (leave '' for no link).
+// Press and mentions on the Info page. url is optional (leave '' for no link).
+// logo: a file in dist/assets/logos/<logo>.svg or .png; while it is missing, the outlet's name is shown instead.
 export const MENTIONS = [
-  { year: '2026', outlet: '[Publicație]', title: { ro: '[Titlul articolului sau al mențiunii]', en: '[Article or mention title]' }, url: '' },
-  { year: '2026', outlet: '[Publicație]', title: { ro: '[Titlul articolului sau al mențiunii]', en: '[Article or mention title]' }, url: '' },
+  { year: '2026', logo: 'big-see', outlet: 'BIG SEE', title: { ro: 'Onora Clinic, câștigător BIG SEE Interior Design Award 2026', en: 'Onora Clinic, winner of the BIG SEE Interior Design Award 2026' }, url: 'https://bigsee.eu/onora-clinic-by-stefan-bugalete-design-studio/' },
+  { year: '', logo: 'abc', mark: 'aBC', outlet: 'aBC – a Business of Creativity', title: { ro: 'aBC Podcast #3.31: parcursul lui Ștefan Bugalete', en: 'aBC Podcast #3.31: the path of Ștefan Bugalete' }, url: 'https://antreprenoriatcreativ.ro/emisiuni/' },
+  { year: '', logo: 'igloo', outlet: 'igloo', title: { ro: 'Echilibru bine dozat de clasic și modern într-un apartament din Iași', en: 'A well-measured balance of classic and modern in an apartment in Iași' }, url: 'https://igloo.ro/echilibru-bine-dozat-de-clasic-si-modern-intr-un-apartament-din-iasi/' },
+  { year: '2022', logo: 'building-home', mark: 'Building Home', outlet: 'Building HOME', title: { ro: 'Speaker la International Good Living Forum 2022', en: 'Speaker at the International Good Living Forum 2022' }, url: 'https://romaniaconstruieste.ro/eveniment/building-home-2022/' },
 ];
 
 export const T = {
@@ -146,7 +150,6 @@ export const T = {
       bio: [
         'Ștefan Bugalete este arhitect și fondatorul biroului. De peste opt ani proiectează interioare rezidențiale în contexte foarte diferite.',
         'Lucrările lui aduc arhitectura, materialele și viața de zi cu zi într-un echilibru clar, ghidat de un minimalism funcțional, de alegeri sincere de materiale și de atenție la fiecare proiect.',
-        'Biroul lucrează pentru clienți privați care vor un serviciu de top și pentru clinici medicale, din Iași, din București și la distanță, pentru clienți din alte țări.',
       ],
       portraitAlt: 'Ștefan Bugalete, arhitect, așezat pe o canapea într-un living cu pereți bej',
       awardsTitle: 'Premii',
@@ -230,9 +233,8 @@ export const T = {
       h1: 'Ștefan Bugalete',
       role: 'Architect and founder',
       bio: [
-        'Ștefan Bugalete is an architect and the founder of the studio. For more than eight years, he has developed residential interiors across a range of contexts.',
+        'Ștefan Bugalete is an architect and founder of the studio. For more than eight years, he has developed residential interiors across a range of contexts.',
         'His work brings architecture, materials and everyday life into clear balance, guided by functional minimalism, honest material choices and close attention to each project.',
-        'The studio works for private clients who expect a top-tier service and for medical clinics, from Iași, from Bucharest and remotely for clients abroad.',
       ],
       portraitAlt: 'Ștefan Bugalete, architect, seated on a sofa in a living room with beige walls',
       awardsTitle: 'Awards',

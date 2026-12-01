@@ -136,6 +136,11 @@ function footer(t, page) {
 </html>`;
 }
 
+// An award or press logo: the file in dist/assets/logos/<key>.svg|.png, or the name set as a wordmark until the file exists.
+const logoMark = (here, key, name, mark = name) => {
+  const file = ['svg', 'png', 'jpg'].map((x) => `${key}.${x}`).find((f) => existsSync(join(OUT, 'assets', 'logos', f)));
+  return `<span class="logo-mark">${file ? `<img src="${asset(here, 'logos/' + file)}" alt="${esc(name)}" loading="lazy" decoding="async">` : `<span class="logo-mark__word">${esc(mark)}</span>`}</span>`;
+};
 const btn = (href, label, cls = '') => `<a class="btn ${cls}" href="${href}"><span>${esc(label)}</span>${ARROW}</a>`;
 const awardsList = (t) => `<ul class="awards">${AWARDS.map((a) => `
   <li class="award"><span class="award__year">${a.year}</span><span class="award__title">${esc(a.title[t.lang])}</span><span class="award__meta">${esc(a.result[t.lang])}</span><span class="award__project">${esc(a.project[t.lang])}</span></li>`).join('')}
@@ -250,8 +255,9 @@ function about(t) {
   const [lead, ...rest] = a.bio;
   const [first, ...last] = SITE.name.split(' ');
   const L = t.lang === 'ro' ? { bio: 'Biografie', press: 'Apariții și mențiuni' } : { bio: 'Biography', press: 'Press and mentions' };
-  const row = (year, title, meta, url) => `<li class="ab2-row">
+  const row = (year, logo, title, meta, url) => `<li class="ab2-row ab2-row--logo">
           <span class="ab2-row__year">${esc(year)}</span>
+          ${logo}
           <span class="ab2-row__title">${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(title)}</a>` : esc(title)}</span>
           <span class="ab2-row__meta">${esc(meta)}</span>
         </li>`;
@@ -281,14 +287,14 @@ ${header(t, page)}
   <section class="ab2-sec" aria-labelledby="aw-h">
     <h2 id="aw-h" class="label ab2-sec__label">${esc(a.awardsTitle)}</h2>
     <ul class="ab2-rows">
-        ${AWARDS.map((w) => row(w.year, w.title[t.lang], `${w.result[t.lang]} · ${w.project[t.lang]}`)).join('\n        ')}
+        ${AWARDS.map((w) => row(w.year, logoMark(here, w.logo, w.org), w.title[t.lang], `${w.result[t.lang]} · ${w.project[t.lang]}`, w.url)).join('\n        ')}
     </ul>
   </section>
 
   <section class="ab2-sec" aria-labelledby="pr-h">
     <h2 id="pr-h" class="label ab2-sec__label">${esc(L.press)}</h2>
     <ul class="ab2-rows ab2-rows--small">
-        ${MENTIONS.map((m) => row(m.year, m.outlet, m.title[t.lang] || m.title.ro, m.url)).join('\n        ')}
+        ${MENTIONS.map((m) => row(m.year, logoMark(here, m.logo, m.outlet, m.mark), m.title[t.lang] || m.title.ro, m.outlet, m.url)).join('\n        ')}
     </ul>
   </section>
 </main>
@@ -326,9 +332,9 @@ ${header(t, page)}
       <div class="ab3-bio" data-enter>${a.bio.slice(1).map((x) => `<p>${esc(x)}</p>`).join('')}</div>
     </header>
     ${sec(1, 'sv-h', L.services, `<ol class="ab3-list">${a.services.map((s, i) => `<li><span>${pad(i + 1)}</span>${esc(s)}</li>`).join('')}</ol>`)}
-    ${sec(2, 'aw-h', L.awards, `<ul class="ab3-awards">${AWARDS.map((w) => `<li><span class="ab3-awards__project">${esc(w.project[t.lang])}</span><span class="ab3-awards__title">${esc(w.title[t.lang])}</span><span class="ab3-awards__meta">${esc(w.result[t.lang])} · ${w.year}</span></li>`).join('')}</ul>`)}
+    ${sec(2, 'aw-h', L.awards, `<ul class="ab3-awards">${AWARDS.map((w) => `<li>${logoMark(here, w.logo, w.org)}<span class="ab3-awards__project">${esc(w.project[t.lang])}</span><span class="ab3-awards__title">${esc(w.title[t.lang])}</span><span class="ab3-awards__meta">${esc(w.result[t.lang])} · ${w.year}</span></li>`).join('')}</ul>`)}
     ${sec(3, 'fq-h', L.faq, `<div class="ab3-faq">${a.faq.map((f) => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}</div>`)}
-    ${sec(4, 'pr-h', L.press, `<ul class="ab3-press">${MENTIONS.map((m) => `<li><span>${esc(m.year)}</span><span>${m.url ? `<a class="ln" href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.outlet)}</a>` : esc(m.outlet)}</span><span>${esc(m.title[t.lang] || m.title.ro)}</span></li>`).join('')}</ul>`)}
+    ${sec(4, 'pr-h', L.press, `<ul class="ab3-press">${MENTIONS.map((m) => `<li>${m.url ? `<a href="${esc(m.url)}" target="_blank" rel="noopener">` : '<div>'}${logoMark(here, m.logo, m.outlet, m.mark)}<span class="ab3-press__title">${esc(m.title[t.lang] || m.title.ro)}</span><span class="ab3-press__meta">${esc([m.outlet, m.year].filter(Boolean).join(' · '))}</span>${m.url ? '</a>' : '</div>'}</li>`).join('')}</ul>`)}
     <p class="ab3-cta">${btn(rel(here, ROUTES.contact[t.lang]), L.cta)}</p>
   </div>
 </main>
