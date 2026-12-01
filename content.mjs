@@ -7,6 +7,9 @@ import { readFileSync } from 'node:fs';
 export const SITE = {
   domain: 'https://stefanbugalete.com', // assumed from the contact email; change if the domain differs
   email: 'contact@stefanbugalete.com',
+  // Web3Forms access key: the contact form sends its messages through web3forms.com to the email above.
+  // It is public by design (it can only send to that address), so it is safe in the page.
+  web3formsKey: '52dff61f-78dc-4a94-80f4-e106b89a7d1f',
   instagram: 'https://www.instagram.com/stefan.bugalete/',
   instagramHandle: '@stefan.bugalete',
   name: 'Ștefan Bugalete',

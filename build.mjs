@@ -342,10 +342,14 @@ ${header(t, page)}
       <div><dt>Instagram</dt><dd><a class="ln" href="${SITE.instagram}" rel="me noopener" target="_blank">${SITE.instagramHandle}</a></dd></div>
     </dl>
     <p class="label ct3-or">${esc(L.or)}</p>
-    <form class="form ct-form ct3-form" action="${rel(here, '/send.php')}" method="post" novalidate
+    <form class="form ct-form ct3-form" action="https://api.web3forms.com/submit" method="post" novalidate
       data-email="${SITE.email}" data-subject="${esc(f.subject)}" data-opened="${esc(f.opened)}" data-sending="${esc(f.sending)}" data-sent="${esc(f.sent)}" data-failed="${esc(f.failed)}" data-err-one="${esc(f.errOne)}" data-err-many="${esc(f.errMany)}">
-      <input type="hidden" name="lang" value="${t.lang}">
-      <p class="sr-only" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></p>
+      <input type="hidden" name="access_key" value="${SITE.web3formsKey}">
+      <input type="hidden" name="subject" value="Mesaj nou de pe site">
+      <input type="hidden" name="from_name" value="Site ${esc(SITE.name)}">
+      <input type="hidden" name="pagina" value="${t.lang === 'ro' ? 'română' : 'engleză'}">
+      <input type="hidden" name="redirect" value="${abs(here)}?sent=1">
+      <p class="sr-only" aria-hidden="true"><label>Botcheck<input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label></p>
       ${field('f-name', f.name, '<input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-err">', f.errName, true)}
       ${field('f-email', f.email, '<input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="f-email-err">', f.errEmail, true)}
       ${field('f-message', f.message, '<textarea id="f-message" name="message" rows="4" required aria-describedby="f-message-err"></textarea>', f.errMessage, true)}

@@ -126,7 +126,7 @@
     if (location.hash) apply(location.hash.slice(1), false);
   }
 
-  // ---------- contact form: checks, then sends it through send.php (or opens a prepared email) ----------
+  // ---------- contact form: checks, then sends it through Web3Forms to the studio email (or opens a prepared email) ----------
   const form = document.querySelector('.form');
   if (form) {
     const status = form.querySelector('.form__status');
@@ -147,11 +147,13 @@
       };
       const button = form.querySelector('[type="submit"]');
       button.disabled = true; status.textContent = form.dataset.sending;
-      fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
+      const data = new FormData(form);
+      data.set('subject', `Mesaj nou de pe site · ${v('f-name')}`);
+      data.delete('redirect');
+      fetch(form.action, { method: 'POST', body: data, headers: { Accept: 'application/json' } })
         .then((r) => r.json()).then((r) => {
-          if (r.ok) { form.reset(); status.textContent = form.dataset.sent; }
-          else if (r.code === 'invalid') { status.textContent = form.dataset.errMany.replace('{n}', '').trim(); }
-          else throw new Error(r.code);
+          if (r.success) { form.reset(); status.textContent = form.dataset.sent; }
+          else throw new Error(r.message || 'not sent');
         })
         .catch(() => { status.textContent = form.dataset.failed; mailto(); })
         .finally(() => { button.disabled = false; });
