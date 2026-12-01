@@ -1,0 +1,22 @@
+# Static site, built by build.mjs. Replaces the WordPress rules.
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{HTTPS} off
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+RewriteRule ^about/?$ /info/ [L,R=301]
+RewriteRule ^despre/?$ /ro/info/ [L,R=301]
+RewriteRule ^(portfolio|projects|proiecte|portofoliu)/?$ /work/ [L,R=301]
+</IfModule>
+
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType image/jpeg "access plus 1 month"
+ExpiresByType image/png "access plus 1 month"
+ExpiresByType image/svg+xml "access plus 1 month"
+ExpiresByType text/css "access plus 1 week"
+ExpiresByType text/javascript "access plus 1 week"
+</IfModule>

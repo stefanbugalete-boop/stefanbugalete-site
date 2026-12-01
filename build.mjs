@@ -411,6 +411,31 @@ for (const lang of ['en', 'ro']) {
 
 write('assets/favicon.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="90 85 620 620"><style>path{fill:#1a1815}@media (prefers-color-scheme:dark){path{fill:#eae3d8}}</style><path d="${MARK}"/></svg>`);
 
+// Server settings for Apache/LiteSpeed hosting (Hostinger): the 404 page, https, and the old WordPress addresses sent to the new pages.
+write('.htaccess', `# Static site, built by build.mjs. Replaces the WordPress rules.
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{HTTPS} off
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+RewriteRule ^about/?$ ${ROUTES.about.en} [L,R=301]
+RewriteRule ^despre/?$ ${ROUTES.about.ro} [L,R=301]
+RewriteRule ^(portfolio|projects|proiecte|portofoliu)/?$ ${ROUTES.portfolio.en} [L,R=301]
+</IfModule>
+
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType image/jpeg "access plus 1 month"
+ExpiresByType image/png "access plus 1 month"
+ExpiresByType image/svg+xml "access plus 1 month"
+ExpiresByType text/css "access plus 1 week"
+ExpiresByType text/javascript "access plus 1 week"
+</IfModule>
+`);
+
 write('robots.txt', `# Search engines and AI assistants are welcome.
 User-agent: *
 Allow: /
