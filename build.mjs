@@ -397,6 +397,13 @@ function infinite(t, mode, asHome = false) {
   }
   return `${asHome ? head(t, page) : head(t, page).replace('<link rel="canonical"', '<meta name="robots" content="noindex"><link rel="canonical"')}
 <body class="page-home page-inf">
+<div class="loader" aria-hidden="true">
+  <div class="loader__in">
+    <p class="loader__name"><span>ștefan</span>bugalete</p>
+    <p class="loader__sub">Architecture &amp; Design</p>
+    <span class="loader__bar"></span>
+  </div>
+</div>
 ${header(t, page)}
 <main id="main">
   ${body}
@@ -409,6 +416,18 @@ ${header(t, page)}
     <a class="inf-all ln ln--arrow" href="${rel(here, ROUTES.portfolio[t.lang])}">${esc(t.nav.portfolio)} ${ARROW}</a>
   </div>
 </main>
+<script>
+// the loader stays until the first photographs are ready (at least 1.2 s for the name, at most 4 s), then the collage appears all at once
+(function () {
+  var html = document.documentElement, start = Date.now(), done = false;
+  var imgs = [].slice.call(document.querySelectorAll('.inf-field img, .inf-cols img')).slice(0, 12), left = imgs.length;
+  function reveal() { if (done) return; done = true; setTimeout(function () { html.classList.add('is-loaded'); }, Math.max(0, 1200 - (Date.now() - start))); }
+  function one() { if (--left <= 0) reveal(); }
+  imgs.forEach(function (i) { if (i.complete) one(); else { i.addEventListener('load', one, { once: true }); i.addEventListener('error', one, { once: true }); } });
+  if (!imgs.length) reveal();
+  setTimeout(reveal, 4000);
+})();
+</script>
 <script src="${asset(here, 'site.js')}" defer></script>
 </body>
 </html>`;
