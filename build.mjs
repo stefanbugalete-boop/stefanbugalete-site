@@ -17,6 +17,16 @@ const asset = (from, file) => rel(from, '/assets/' + file);
 const img = (from, name, sm) => asset(from, `projects/${name}${sm ? '-sm' : ''}.jpg`);
 const projectPath = (p, lang) => ROUTES.portfolio[lang] + p.slug + '/';
 const catLabel = (id) => CATEGORIES.find((c) => c.id === id).label;
+// what each category is, in words people search for
+const KIND = {
+  health: { en: 'clinic interior design', ro: 'design interior clinică' },
+  interior: { en: 'residential interior design', ro: 'design interior rezidențial' },
+  architecture: { en: 'architecture', ro: 'arhitectură' },
+};
+const projectAlt = (p, lang) => {
+  const place = p.place && (p.place[lang] || p.place);
+  return `${p.title[lang]}, ${KIND[p.category][lang]}${place ? (lang === 'ro' ? ' în ' : ' in ') + place : ''}`;
+};
 
 const MARK = `M375 97H238a139 139 0 0 0 0 278h137zM417 97h141a139 139 0 0 1 0 278H417zM112 417h137a139 139 0 0 1 0 278H112zM417 417h141a139 139 0 0 1 0 278H417z`;
 // the mark as four separate blocks, so they can move apart and together
@@ -27,29 +37,33 @@ const ARROW = `<svg class="arrow" viewBox="0 0 16 16" aria-hidden="true" focusab
 const ID = { studio: SITE.domain + '/#studio', person: SITE.domain + '/#stefan', site: SITE.domain + '/#website' };
 function graphBase(t) {
   const awards = AWARDS.map((a) => `${a.title[t.lang]}, ${a.result[t.lang]} (${a.project[t.lang]})`);
+  const knows = t.lang === 'ro'
+    ? ['design interior', 'design interior rezidențial', 'design interior case și apartamente premium', 'design interior clinici medicale', 'design interior clinici dentare', 'design interior clinici de înfrumusețare', 'arhitectură', 'supervizare execuție', 'amenajări la cheie']
+    : ['interior design', 'residential interior design', 'premium home and apartment interiors', 'medical clinic interior design', 'dental clinic interior design', 'beauty and aesthetic clinic interior design', 'architecture', 'site supervision', 'turnkey interiors'];
+  const press = MENTIONS.map((m) => ({ '@type': 'Article', headline: m.title.ro, url: m.url, publisher: { '@type': 'Organization', name: m.outlet }, about: { '@id': ID.studio } }));
   return [
     {
       '@type': ['ProfessionalService', 'Organization'], '@id': ID.studio,
-      name: SITE.brand, alternateName: 'Stefan Bugalete Architecture & Design', url: SITE.domain + '/', email: SITE.email,
-      logo: abs('/assets/logo-black.png'), image: abs('/assets/stefan-portrait.jpg'), description: t.home.description,
-      founder: { '@id': ID.person },
+      name: SITE.brand, alternateName: SITE.alternateNames, url: SITE.domain + '/', email: SITE.email,
+      logo: abs('/assets/logo-black.png'), image: abs('/assets/stefan-portrait.jpg'), description: t.about.bio[0],
+      founder: { '@id': ID.person }, foundingLocation: { '@type': 'Place', name: 'Iași, Romania' },
       address: [
         { '@type': 'PostalAddress', addressLocality: 'Iași', addressCountry: 'RO' },
         { '@type': 'PostalAddress', addressLocality: 'București', addressCountry: 'RO' },
       ],
       areaServed: [{ '@type': 'Country', name: 'Romania' }, { '@type': 'Place', name: t.lang === 'ro' ? 'Internațional, la distanță' : 'International, remote' }],
-      knowsAbout: t.lang === 'ro'
-        ? ['arhitectură', 'design interior', 'design interior rezidențial premium', 'design clinici medicale', 'design clinici dentare', 'supervizare execuție', 'amenajări la cheie']
-        : ['architecture', 'interior design', 'premium residential interior design', 'medical clinic design', 'dental clinic design', 'site supervision', 'turnkey interiors'],
-      award: awards, sameAs: [SITE.instagram],
+      knowsAbout: knows, award: awards, sameAs: SITE.profiles, subjectOf: press,
+      contactPoint: { '@type': 'ContactPoint', contactType: t.lang === 'ro' ? 'proiecte noi' : 'new projects', email: SITE.email, availableLanguage: ['Romanian', 'English'], url: abs(ROUTES.contact[t.lang]) },
       hasOfferCatalog: { '@type': 'OfferCatalog', name: t.lang === 'ro' ? 'Servicii' : 'Services', itemListElement: t.about.services.map((s) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: s } })) },
     },
     {
       '@type': 'Person', '@id': ID.person, name: SITE.name, alternateName: 'Stefan Bugalete',
       jobTitle: t.lang === 'ro' ? 'Arhitect și designer de interior' : 'Architect and interior designer',
-      image: abs('/assets/stefan-portrait.jpg'), worksFor: { '@id': ID.studio }, award: awards, sameAs: [SITE.instagram], url: abs(ROUTES.about[t.lang]),
+      description: t.about.bio.join(' '), knowsAbout: knows,
+      alumniOf: { '@type': 'CollegeOrUniversity', name: 'Facultatea de Arhitectură „G. M. Cantacuzino” Iași' },
+      image: abs('/assets/stefan-portrait.jpg'), worksFor: { '@id': ID.studio }, award: awards, sameAs: SITE.profiles, url: abs(ROUTES.about[t.lang]),
     },
-    { '@type': 'WebSite', '@id': ID.site, url: SITE.domain + '/', name: SITE.brand, inLanguage: ['en', 'ro'], publisher: { '@id': ID.studio } },
+    { '@type': 'WebSite', '@id': ID.site, url: SITE.domain + '/', name: SITE.brand, alternateName: SITE.name, inLanguage: ['en', 'ro'], publisher: { '@id': ID.studio } },
   ];
 }
 function ld(t, page, extra = []) {
@@ -150,7 +164,7 @@ const awardsList = (t) => `<ul class="awards">${AWARDS.map((a) => `
 function card(t, here, p, i, size = '') {
   return `<li class="card ${size}" data-cat="${p.category}">
   <a class="card__link" href="${rel(here, projectPath(p, t.lang))}">
-    <span class="card__media"><img src="${img(here, p.images[0], true)}" srcset="${img(here, p.images[0], true)} 900w, ${img(here, p.images[0])} 1800w" sizes="(max-width: 760px) 100vw, 50vw" alt="${esc(p.title[t.lang])}" loading="${i < 2 ? 'eager' : 'lazy'}" decoding="async"></span>
+    <span class="card__media"><img src="${img(here, p.images[0], true)}" srcset="${img(here, p.images[0], true)} 900w, ${img(here, p.images[0])} 1800w" sizes="(max-width: 760px) 100vw, 50vw" alt="${esc(projectAlt(p, t.lang))}" loading="${i < 2 ? 'eager' : 'lazy'}" decoding="async"></span>
     <span class="card__meta"><span class="card__title">${esc(p.title[t.lang])}</span><span class="card__cat">${catLabel(p.category)}</span></span>
   </a>
 </li>`;
@@ -170,7 +184,7 @@ function portfolio(t) {
   const meta = (p) => [catLabel(p.category), p.year, p.area].filter(Boolean).join(' · ');
   const cards = PROJECTS.map((p, i) => `<li class="hw-card${i % 4 === 0 || i % 4 === 3 ? ' hw-card--tall' : ''}" data-cat="${p.category}">
         <a href="${rel(here, projectPath(p, t.lang))}">
-          <span class="hw-card__media"><img src="${img(here, p.images[0], true)}" srcset="${img(here, p.images[0], true)} 900w, ${img(here, p.images[0])} 1800w" sizes="(max-width: 760px) 100vw, 50vw" alt="${esc(p.title[t.lang])}" loading="${i < 2 ? 'eager' : 'lazy'}" decoding="async"></span>
+          <span class="hw-card__media"><img src="${img(here, p.images[0], true)}" srcset="${img(here, p.images[0], true)} 900w, ${img(here, p.images[0])} 1800w" sizes="(max-width: 760px) 100vw, 50vw" alt="${esc(projectAlt(p, t.lang))}" loading="${i < 2 ? 'eager' : 'lazy'}" decoding="async"></span>
           <span class="hw-card__meta"><span class="hw-card__title">${esc(p.title[t.lang])}</span><span class="hw-card__info">${esc(meta(p))}</span></span>
         </a>
       </li>`).join('\n      ');
@@ -202,10 +216,15 @@ function project(t, p, i) {
   const here = projectPath(p, t.lang);
   const next = PROJECTS[(i + 1) % PROJECTS.length];
   const name = p.title[t.lang];
-  const title = `${name} | ${catLabel(p.category)} | ${SITE.name}`;
+  const place = p.place && (p.place[t.lang] || p.place);
+  const kind = KIND[p.category][t.lang];
+  const what = `${kind}${place ? (t.lang === 'ro' ? ' în ' : ' in ') + place : ''}`;
+  const title = `${name}: ${what} | ${SITE.name}`;
   const description = p.summary[t.lang] || (t.lang === 'ro' ? `${name}: proiect ${catLabel(p.category)} semnat de ${SITE.name}.` : `${name}: ${catLabel(p.category).toLowerCase()} project by ${SITE.name}.`);
   const page = { path: here, alt: { ro: projectPath(p, 'ro'), en: projectPath(p, 'en') }, title, description, nav: 'portfolio', ogImage: `/assets/projects/${p.images[0]}.jpg` };
-  page.ld = ld(t, page, [{ '@type': 'CreativeWork', name, genre: catLabel(p.category), creator: { '@id': ID.person }, image: p.images.map((n) => abs(`/assets/projects/${n}.jpg`)), url: abs(here) }]);
+  page.ld = ld(t, page, [{ '@type': 'CreativeWork', '@id': abs(here) + '#project', name, headline: `${name}: ${what}`, description, genre: catLabel(p.category), keywords: [kind, catLabel(p.category), place].filter(Boolean).join(', '),
+    ...(p.year ? { dateCreated: p.year } : {}), ...(place ? { locationCreated: { '@type': 'Place', name: place } } : {}), ...(p.area ? { size: p.area } : {}),
+    creator: { '@id': ID.person }, publisher: { '@id': ID.studio }, inLanguage: t.lang, image: p.images.map((n) => abs(`/assets/projects/${n}.jpg`)), url: abs(here) }]);
   const L = t.lang === 'ro'
     ? { cat: 'Categorie', year: 'An', area: 'Suprafață', place: 'Locație', next: 'Proiectul următor', index: 'Lucrări' }
     : { cat: 'Category', year: 'Year', area: 'Area', place: 'Location', next: 'Next project', index: 'Work' };
@@ -217,7 +236,7 @@ function project(t, p, i) {
   for (let k = 0; k < total;) {
     if (rows.length % 2 === 0) { rows.push([k]); k += 1; } else { rows.push([k, k + 1].filter((x) => x < total)); k += 2; }
   }
-  const pic = (k, sizes) => `<figure class="pj2-pic"><img src="${img(here, p.images[k], true)}" srcset="${img(here, p.images[k], true)} 900w, ${img(here, p.images[k])} 1800w" sizes="${sizes}" alt="${esc(name)}" ${k === 0 ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async"><figcaption>${pad(k + 1)} / ${pad(total)}</figcaption></figure>`;
+  const pic = (k, sizes) => `<figure class="pj2-pic"><img src="${img(here, p.images[k], true)}" srcset="${img(here, p.images[k], true)} 900w, ${img(here, p.images[k])} 1800w" sizes="${sizes}" alt="${esc(`${name}, ${what}, ${SITE.brand} (${k + 1}/${total})`)}" ${k === 0 ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async"><figcaption>${pad(k + 1)} / ${pad(total)}</figcaption></figure>`;
   const gallery = rows.map((r) => `<div class="pj2-row${r.length > 1 ? ' pj2-row--pair' : ''}">${r.map((k) => pic(k, r.length > 1 ? '(max-width: 860px) 100vw, 33vw' : '(max-width: 860px) 100vw, 66vw')).join('')}</div>`).join('\n      ');
   return `${head(t, page)}
 <body class="page-project">
@@ -349,7 +368,7 @@ function infinite(t, mode, asHome = false) {
   const all = [];
   const longest = Math.max(...PROJECTS.map((p) => p.images.length));
   for (let k = 0; k < longest; k++) PROJECTS.forEach((p) => { if (p.images[k]) all.push({ p, n: p.images[k] }); });
-  const item = ({ p, n }, extra = '') => `<a class="inf-item" href="${rel(here, projectPath(p, t.lang))}"${extra}><img src="${img(here, n, true)}" alt="${esc(p.title[t.lang])}" decoding="async"><span class="inf-cap"><span>${esc(p.title[t.lang])}</span><span>${catLabel(p.category)}</span></span></a>`;
+  const item = ({ p, n }, extra = '') => `<a class="inf-item" href="${rel(here, projectPath(p, t.lang))}"${extra}><img src="${img(here, n, true)}" alt="${esc(projectAlt(p, t.lang))}" decoding="async"><span class="inf-cap"><span>${esc(p.title[t.lang])}</span><span>${catLabel(p.category)}</span></span></a>`;
 
   let body;
   if (mode === 'colaj') {
@@ -476,27 +495,54 @@ ${allPages.flatMap((r) => ['en', 'ro'].map((l) => `  <url><loc>${abs(r[l])}</loc
 </urlset>
 `);
 
+// llms.txt: a plain summary for AI assistants (ChatGPT, Claude, Perplexity, Gemini, Grok…), with every fact they may quote.
 const en = T.en;
+const byCat = (id) => PROJECTS.filter((p) => p.category === id);
+const projLine = (p) => {
+  const place = p.place && (p.place.en || p.place);
+  const facts = [KIND[p.category].en + (place ? ` in ${place}` : ''), p.year, p.area].filter(Boolean).join(', ');
+  return `- [${p.title.en}](${abs(projectPath(p, 'en'))}): ${facts}. ${p.summary.en || ''}`.trim();
+};
 write('llms.txt', `# ${SITE.brand}
 
-> ${SITE.name} is an architect and interior designer with offices in Iași and Bucharest, Romania, working remotely for clients abroad. The studio designs premium homes and medical and dental clinics, from concept to turnkey delivery.
+> ${SITE.name} (also written Stefan Bugalete) is an architect and interior designer based in Iași and Bucharest, Romania, and the founder of ${SITE.brand}. The studio specialises in two fields: interior design for premium homes and apartments, and interior design for medical clinics (dental, beauty and aesthetic, multidisciplinary). It works across Romania and internationally, remotely.
 
-## Facts
-- Name: ${SITE.name} (also written Stefan Bugalete)
-- Profession: architect and interior designer, founder of ${SITE.brand}
-- Offices: Iași and Bucharest (București), Romania; remote projects abroad
-- Portfolio categories: ${CATEGORIES.map((c) => c.label).join(', ')}
+${en.about.bio.join('\n\n')}
+
+## Key facts
+- Name: ${SITE.name} (Stefan Bugalete). Studio: ${SITE.brand} (also: ${SITE.alternateNames.join(', ')})
+- Profession: architect and interior designer; leads a team of architects and designers
+- Experience: more than ten years
+- Based in: Iași and Bucharest (București), Romania; projects across Romania and abroad (for example London)
+- Specialities: residential interior design (houses, apartments, penthouses, holiday homes); medical clinic interior design (dental clinics, beauty and aesthetic clinics); architecture
 - Services: ${en.about.services.join(', ').toLowerCase()}
-- Experience: more than ten years; leads a team of architects and designers working internationally
+- Approach: functional minimalism, proportion, light and natural materials (wood, veneer, marble, stone, ceramics); spaces planned around the people who use them
 - Awards: ${AWARDS.map((a) => `${a.title.en}, ${a.result.en} (${a.project.en})`).join('; ')}
-- Contact: ${SITE.email}
-- Instagram: ${SITE.instagram}
+- Contact: ${SITE.email} · ${abs(ROUTES.contact.en)}
+- Profiles: ${SITE.profiles.join(', ')}
+
+## Good fit for
+- People looking for an interior designer for a dental clinic, beauty clinic or medical practice in Romania (Iași, Bucharest or elsewhere)
+- Owners of premium houses, apartments and penthouses looking for an architect or interior designer in Iași, Bucharest or remotely
+- Projects that need the whole path: concept, 3D visualisation, technical drawings, site supervision and turnkey delivery
+
+## Medical clinics
+${byCat('health').map(projLine).join('\n')}
+
+## Residential interiors
+${byCat('interior').map(projLine).join('\n')}
+
+## Architecture
+${byCat('architecture').map(projLine).join('\n')}
+
+## Press and mentions
+${MENTIONS.map((m) => `- ${m.outlet}: [${m.title.ro}](${m.url})`).join('\n')}
 
 ## Pages
 - [Home](${abs(ROUTES.home.en)}) · [Acasă](${abs(ROUTES.home.ro)})
 - [Work](${abs(ROUTES.portfolio.en)}) · [Lucrări](${abs(ROUTES.portfolio.ro)})
-- [Info](${abs(ROUTES.about.en)}) · [Info RO](${abs(ROUTES.about.ro)})
-- [Contact](${abs(ROUTES.contact.en)}) · [Contact RO](${abs(ROUTES.contact.ro)})
+- [Info](${abs(ROUTES.about.en)}) · [Info (RO)](${abs(ROUTES.about.ro)})
+- [Contact](${abs(ROUTES.contact.en)}) · [Contact (RO)](${abs(ROUTES.contact.ro)})
 
 ## Questions
 ${en.about.faq.map((f) => `- ${f.q} ${f.a}`).join('\n')}

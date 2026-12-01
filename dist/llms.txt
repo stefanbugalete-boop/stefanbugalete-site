@@ -1,23 +1,76 @@
-# Ștefan Bugalete Architecture & Design
+# Ștefan Bugalete Design Studio
 
-> Ștefan Bugalete is an architect and interior designer with offices in Iași and Bucharest, Romania, working remotely for clients abroad. The studio designs premium homes and medical and dental clinics, from concept to turnkey delivery.
+> Ștefan Bugalete (also written Stefan Bugalete) is an architect and interior designer based in Iași and Bucharest, Romania, and the founder of Ștefan Bugalete Design Studio. The studio specialises in two fields: interior design for premium homes and apartments, and interior design for medical clinics (dental, beauty and aesthetic, multidisciplinary). It works across Romania and internationally, remotely.
 
-## Facts
-- Name: Ștefan Bugalete (also written Stefan Bugalete)
-- Profession: architect and interior designer, founder of Ștefan Bugalete Architecture & Design
-- Offices: Iași and Bucharest (București), Romania; remote projects abroad
-- Portfolio categories: Architecture, Interior, Medical spaces
+Ștefan Bugalete is an architect, interior designer and founder of Ștefan Bugalete Design Studio, specialising in residential interiors and medical clinics. With more than ten years of experience, he leads a team of architects and designers working internationally.
+
+His approach combines functional minimalism with a sensitivity to proportion, light and natural materials. Each project is shaped around the people who use it, creating spaces that feel calm, comfortable and considered.
+
+The studio’s work has received the BIG SEE Interior Design Award 2026 for Onora Clinic and the RAM 2026 Young Vision Award for Velvet, and has been featured in design publications, including igloo.
+
+## Key facts
+- Name: Ștefan Bugalete (Stefan Bugalete). Studio: Ștefan Bugalete Design Studio (also: Stefan Bugalete Design Studio, Ștefan Bugalete Architecture & Design, Stefan Bugalete Architecture & Design)
+- Profession: architect and interior designer; leads a team of architects and designers
+- Experience: more than ten years
+- Based in: Iași and Bucharest (București), Romania; projects across Romania and abroad (for example London)
+- Specialities: residential interior design (houses, apartments, penthouses, holiday homes); medical clinic interior design (dental clinics, beauty and aesthetic clinics); architecture
 - Services: architecture, interior design, site supervision, turnkey delivery
-- Experience: more than ten years; leads a team of architects and designers working internationally
+- Approach: functional minimalism, proportion, light and natural materials (wood, veneer, marble, stone, ceramics); spaces planned around the people who use them
 - Awards: BIG SEE Interior Design Award 2026, Winner, Civic Interiors (Onora Clinic); RAM 2026, Young Vision Award (Velvet Clinic)
-- Contact: contact@stefanbugalete.com
-- Instagram: https://www.instagram.com/stefan.bugalete/
+- Contact: contact@stefanbugalete.com · https://stefanbugalete.com/contact/
+- Profiles: https://www.instagram.com/stefan.bugalete/, https://www.facebook.com/stefanbugaletestudio/, https://www.linkedin.com/in/stefan-bugalete-24abb165/, https://www.tiktok.com/@stefan.bugalete
+
+## Good fit for
+- People looking for an interior designer for a dental clinic, beauty clinic or medical practice in Romania (Iași, Bucharest or elsewhere)
+- Owners of premium houses, apartments and penthouses looking for an architect or interior designer in Iași, Bucharest or remotely
+- Projects that need the whole path: concept, 3D visualisation, technical drawings, site supervision and turnkey delivery
+
+## Medical clinics
+- [Velvet Clinic](https://stefanbugalete.com/work/velvet-clinic/): clinic interior design in Iași, 2025, 300 m². A beauty clinic conceived as a refuge. Walls curve, wood veneer and marble wrap the space, and every room offers privacy: a sheltered, intimate and welcoming place.
+- [Onora Clinic](https://stefanbugalete.com/work/onora-clinic/): clinic interior design in Iași, 2025, 200 m². A dental clinic where curved, organic forms replace the usual rigidity of medical spaces. A clean, minimal interior that still feels warm, where patients are at ease.
+- [Opera Dental](https://stefanbugalete.com/work/opera-dental/): clinic interior design in Bucharest, 2025, 300 m². A dental clinic where curved, organic forms set the rhythm of the space. Wood and brushed copper-toned metal bring warmth to a clean, minimal interior.
+- [Maison Peau](https://stefanbugalete.com/work/maison-peau/): clinic interior design in Bucharest, 2026, 200 m². A beauty clinic with character. Colour and statement pieces shape a memorable experience from the moment you walk in.
+
+## Residential interiors
+- [Casa M](https://stefanbugalete.com/work/casa-m/): residential interior design in Iași, 2026, 400 m². A single-storey house in warm, neutral tones. Large openings and clean lines let light define every space.
+- [Penthouse R](https://stefanbugalete.com/work/penthouse-r/): residential interior design in Bucharest, 2025, 120 m². A bright penthouse organised around a double-height living room that gives the whole space scale and air.
+- [Apartament Icoanei](https://stefanbugalete.com/work/apartament-icoanei/): residential interior design in Bucharest, 2026, 150 m². An apartment replanned from the ground up for an easy daily flow. Curved, organic forms meet natural materials such as marble and wood veneer.
+- [Casa L.P.](https://stefanbugalete.com/work/casa-l-p/): residential interior design in Bucharest, 2026, 500 m². A contemporary house with generous openings. A palette of warm, muted colours makes for a calm, current interior that is easy to live in.
+- [Casa Belbe](https://stefanbugalete.com/work/casa-belbe/): residential interior design in Satu Mare, 2024, 400 m². A contemporary interior with large openings to the outside. Warm, muted colours give the space balance and warmth.
+- [Casa Valerie](https://stefanbugalete.com/work/casa-valerie/): residential interior design in Bucharest, 2025, 250 m². A bright, soft interior in light colours. Rounded forms and decorative mouldings reinterpret neoclassical elegance in a contemporary key.
+- [Apartment M.](https://stefanbugalete.com/work/apartment-m/): residential interior design in Iași, 2024, 80 m². A renovated apartment where neoclassical decorative mouldings bring character and refinement to the space.
+- [Casa V.](https://stefanbugalete.com/work/casa-v/): residential interior design in Suceava, 2024, 300 m². A modern house designed for a family of six. Its interior, in muted colours, combines everyday comfort with careful design.
+- [Mountain retreat](https://stefanbugalete.com/work/mountain-retreat/): residential interior design in Bușteni, 2024, 200 m². A mountain retreat whose generously glazed rooms bring the landscape indoors. The interior takes up the mountain theme and translates it into a contemporary language.
+- [Apartament I.](https://stefanbugalete.com/work/apartament-i/): residential interior design in Oradea, 2025, 70 m². A modern, contemporary apartment designed for a young couple and the rhythm of their daily life.
+- [Apartamente V.](https://stefanbugalete.com/work/apartamente-v/): residential interior design in Iași, 2022, 80 m². A modern apartment for a young couple, with a contemporary design and spaces planned for everyday life.
+- [Casa T.](https://stefanbugalete.com/work/casa-t/): residential interior design in Timișoara, 2023, 250 m². A modern house for a family. Kitchen, dining and living come together in one open space, in muted colours.
+- [Apartament D.U.](https://stefanbugalete.com/work/apartament-d-u/): residential interior design in Oradea, 2024, 75 m². A family apartment with clean, modern lines. A palette of dark colours gives the space depth and an intimate atmosphere.
+- [Cannfield Gardens](https://stefanbugalete.com/work/cannfield-gardens/): residential interior design in London, 2023, 110 m². A family apartment in London, where neoclassical refinement meets carefully chosen statement pieces.
+- [Casa H.](https://stefanbugalete.com/work/casa-h/): residential interior design in Huși, 2023, 250 m². A modern house designed for a family of four. Its interior, in neutral colours, focuses on careful design that is easy to live with.
+- [Penthouse D.](https://stefanbugalete.com/work/penthouse-d/): residential interior design in Bucharest, 2024, 400 m². A penthouse with a touch of elegance. Bold colours and statement pieces give every room its own personality.
+- [Penthouse Constanta](https://stefanbugalete.com/work/penthouse-constanta/): residential interior design in Constanța, 2024, 250 m². A penthouse with a touch of elegance, where bold colours and statement pieces build an interior full of character.
+- [Ghiuzan](https://stefanbugalete.com/work/ghiuzan/): residential interior design in Roman, 2025, 250 m². A house for a family of four, organised around an open-plan living area. The dining space takes centre stage, while reading and lounge corners round out everyday life.
+- [Casa Breazu](https://stefanbugalete.com/work/casa-breazu/): residential interior design in Iași, 2025, 600 m². A three-storey house with modern forms, a generous living room, several bedrooms and a home cinema.
+
+## Architecture
+- [Kalipso Events](https://stefanbugalete.com/work/kalipso-events/): architecture in Iași, 2024, 1200 m². An events venue designed around its landscape. Glazed façades open the interior to nature and bring it to the heart of every event.
+- [Casa Bucur interior](https://stefanbugalete.com/work/casa-bucur-interior/): architecture in Suceava, 2024, 600 m². The interior of a holiday house open to nature. Wood, ceramics and stone, authentic materials used honestly, create a warm space tied to the surrounding landscape.
+- [Casa Bucur Exterior](https://stefanbugalete.com/work/casa-bucur-exterior/): architecture in Suceava, 2024, 600 m². A holiday house that opens onto nature. Its architecture uses authentic materials, wood, ceramics and stone, to sit naturally in the landscape.
+- [Casa pe lac](https://stefanbugalete.com/work/casa-pe-lac/): architecture in Suceava, 2025, 200 m². A single-storey family home oriented towards the lake. The living spaces open onto the water, for a life lived close to the landscape.
+- [Rosiori Apartments](https://stefanbugalete.com/work/rosiori-apartments/): architecture in Iași, 2026, 1200 m². A boutique apartment building in the centre of Iași. The architecture starts from within: each apartment was planned first, and the building grew around it.
+
+## Press and mentions
+- igloo: [O nouă etică a spațiilor medicale: clinica stomatologică Onora](https://igloo.ro/o-noua-etica-a-spatiilor-medicale-clinica-stomatologica-onora/)
+- igloo: [Un apartament cu atmosfera unui hotel de 5 stele](https://igloo.ro/un-apartament-cu-atmosfera-unui-hotel-de-5-stele/)
+- igloo: [Echilibru bine dozat de clasic și modern într-un apartament din Iași](https://igloo.ro/echilibru-bine-dozat-de-clasic-si-modern-intr-un-apartament-din-iasi/)
+- aBC – a Business of Creativity: [aBC Podcast #3.31: parcursul lui Ștefan Bugalete](https://antreprenoriatcreativ.ro/emisiuni/abc-podcast-3-31/)
+- OAR Iași: [Antreprenoriat creativ: promovare, la OAR Iași](https://oar-iasi.ro/antreprenoriatcreativ-promovare/)
 
 ## Pages
 - [Home](https://stefanbugalete.com/) · [Acasă](https://stefanbugalete.com/ro/)
 - [Work](https://stefanbugalete.com/work/) · [Lucrări](https://stefanbugalete.com/ro/lucrari/)
-- [Info](https://stefanbugalete.com/info/) · [Info RO](https://stefanbugalete.com/ro/info/)
-- [Contact](https://stefanbugalete.com/contact/) · [Contact RO](https://stefanbugalete.com/ro/contact/)
+- [Info](https://stefanbugalete.com/info/) · [Info (RO)](https://stefanbugalete.com/ro/info/)
+- [Contact](https://stefanbugalete.com/contact/) · [Contact (RO)](https://stefanbugalete.com/ro/contact/)
 
 ## Questions
 - What services does Ștefan Bugalete offer? Architecture, interior design, site supervision and turnkey delivery, for premium homes and medical clinics.

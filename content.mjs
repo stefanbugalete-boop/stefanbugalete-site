@@ -10,7 +10,16 @@ export const SITE = {
   instagram: 'https://www.instagram.com/stefan.bugalete/',
   instagramHandle: '@stefan.bugalete',
   name: 'Ștefan Bugalete',
-  brand: 'Ștefan Bugalete Architecture & Design',
+  brand: 'Ștefan Bugalete Design Studio',
+  // the other names the studio is known by, so search engines and AI assistants connect them
+  alternateNames: ['Stefan Bugalete Design Studio', 'Ștefan Bugalete Architecture & Design', 'Stefan Bugalete Architecture & Design'],
+  // profiles that belong to the studio or to Ștefan (they confirm it is the same person/studio)
+  profiles: [
+    'https://www.instagram.com/stefan.bugalete/',
+    'https://www.facebook.com/stefanbugaletestudio/',
+    'https://www.linkedin.com/in/stefan-bugalete-24abb165/',
+    'https://www.tiktok.com/@stefan.bugalete',
+  ],
 };
 
 export const ROUTES = {
@@ -111,8 +120,8 @@ export const T = {
     rights: 'Toate drepturile rezervate.',
 
     home: {
-      title: 'Ștefan Bugalete: arhitect și designer de interior în Iași și București',
-      description: 'Arhitectură și design interior pentru locuințe premium și clinici medicale, de la concept la predare la cheie. Câștigător BIG SEE Interior Design Award 2026.',
+      title: 'Ștefan Bugalete: designer de interior pentru locuințe și clinici, Iași și București',
+      description: 'Ștefan Bugalete, arhitect și designer de interior din Iași și București: design interior pentru locuințe premium și pentru clinici medicale, dentare și de înfrumusețare. BIG SEE Interior Design Award 2026.',
       heroTitle: 'design & arhitectură',
       places: 'Iași · București · la distanță',
       heroText: 'Locuințe premium și clinici medicale, de la concept până la cheie.',
@@ -133,7 +142,7 @@ export const T = {
       title: 'Lucrări | Ștefan Bugalete, arhitectură și design interior',
       description: 'Proiecte de arhitectură, design interior și clinici medicale semnate de Ștefan Bugalete.',
       h1: 'Lucrări',
-      lead: 'Arhitectură, interioare și spații medicale.',
+      lead: 'Interioare rezidențiale, clinici medicale și arhitectură, în Iași, București și în străinătate.',
       filterLabel: 'Filtrează după categorie',
       count: (n) => n === 1 ? '1 proiect' : `${n} proiecte`,
     },
@@ -198,8 +207,8 @@ export const T = {
     rights: 'All rights reserved.',
 
     home: {
-      title: 'Ștefan Bugalete: architect and interior designer in Iași and Bucharest',
-      description: 'Architecture and interior design for premium homes and medical clinics, from concept to turnkey. Winner of the BIG SEE Interior Design Award 2026.',
+      title: 'Ștefan Bugalete: interior designer for homes and clinics, Iași and Bucharest',
+      description: 'Ștefan Bugalete, architect and interior designer in Iași and Bucharest, Romania: interior design for premium homes and for medical, dental and beauty clinics. BIG SEE Interior Design Award 2026.',
       heroTitle: 'design & architecture',
       places: 'Iași · Bucharest · remote',
       heroText: 'Premium homes and medical clinics, from concept to turnkey.',
@@ -220,7 +229,7 @@ export const T = {
       title: 'Work | Ștefan Bugalete, architecture and interior design',
       description: 'Architecture, interior design and medical clinic projects by Ștefan Bugalete.',
       h1: 'Work',
-      lead: 'Architecture, interiors and medical spaces.',
+      lead: 'Residential interiors, medical clinics and architecture, in Iași, Bucharest and abroad.',
       filterLabel: 'Filter by category',
       count: (n) => n === 1 ? '1 project' : `${n} projects`,
     },
