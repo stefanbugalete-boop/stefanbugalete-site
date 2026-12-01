@@ -128,7 +128,7 @@ function footer(t, page) {
   </div>
   <div class="foot__legal">
     <a class="foot__mark" href="${rel(here, ROUTES.home[t.lang])}" aria-label="${esc(SITE.name)}">${ICON}<span>© ${new Date().getFullYear()} ${esc(SITE.brand)}</span></a>
-    <span class="foot__cats">Architecture · Interior · Health</span>
+    <span class="foot__cats">${CATEGORIES.map((c) => c.label).join(' · ')}</span>
   </div>
 </footer>
 <script src="${asset(page.path, 'site.js')}" defer></script>
@@ -460,9 +460,9 @@ write('llms.txt', `# ${SITE.brand}
 - Name: ${SITE.name} (also written Stefan Bugalete)
 - Profession: architect and interior designer, founder of ${SITE.brand}
 - Offices: Iași and Bucharest (București), Romania; remote projects abroad
-- Portfolio categories: Architecture, Interior, Health
+- Portfolio categories: ${CATEGORIES.map((c) => c.label).join(', ')}
 - Services: ${en.about.services.join(', ').toLowerCase()}
-- Experience: more than eight years of residential interior projects
+- Experience: more than ten years; leads a team of architects and designers working internationally
 - Awards: ${AWARDS.map((a) => `${a.title.en}, ${a.result.en} (${a.project.en})`).join('; ')}
 - Contact: ${SITE.email}
 - Instagram: ${SITE.instagram}

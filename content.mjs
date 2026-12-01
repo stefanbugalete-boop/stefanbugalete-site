@@ -25,7 +25,7 @@ export const ROUTES = {
 export const CATEGORIES = [
   { id: 'architecture', label: 'Architecture' },
   { id: 'interior', label: 'Interior' },
-  { id: 'health', label: 'Health' },
+  { id: 'health', label: 'Medical spaces' },
 ];
 
 // Real projects come from proiecte.txt: `node import-drive.mjs` downloads their photos from Google Drive
@@ -140,12 +140,15 @@ export const T = {
 
     about: {
       title: 'Info | Ștefan Bugalete, arhitect și designer de interior',
-      description: 'Ștefan Bugalete este arhitect și fondatorul biroului Ștefan Bugalete Architecture & Design, cu sedii în Iași și București.',
+      description: 'Ștefan Bugalete este arhitect, designer de interior și fondatorul Ștefan Bugalete Design Studio, specializat în interioare rezidențiale și clinici medicale.',
       h1: 'Ștefan Bugalete',
       role: 'Arhitect și fondator',
       bio: [
-        'Ștefan Bugalete este arhitect și fondatorul biroului. De peste opt ani proiectează interioare rezidențiale în contexte foarte diferite.',
-        'Lucrările lui aduc arhitectura, materialele și viața de zi cu zi într-un echilibru clar, ghidat de un minimalism funcțional, de alegeri sincere de materiale și de atenție la fiecare proiect.',
+        'Ștefan Bugalete este arhitect, designer de interior și fondatorul Ștefan Bugalete Design Studio, un birou specializat în interioare rezidențiale și clinici medicale. Cu peste zece ani de experiență, conduce o echipă de arhitecți și designeri care lucrează la nivel internațional. Formarea sa în arhitectură și design grafic i-a modelat o abordare atentă a spațiului, a proporțiilor și a detaliului.',
+        'Fiecare proiect începe cu oamenii care îl vor folosi. În interioarele rezidențiale, asta înseamnă să înțelegi rutinele de zi cu zi și ce face ca un loc să fie simțit ca acasă. În clinici, înseamnă echilibrul dintre confortul pacienților și nevoile practice ale echipelor medicale. Planurile clare, lumina gândită și materialele alese cu grijă creează spații primitoare, care funcționează firesc.',
+        'Lucrările lui pornesc de la un minimalism funcțional și de la aprecierea pentru textura, profunzimea și caracterul materialelor naturale. Îl atrag suprafețele care îmbătrânesc frumos și capătă bogăție prin folosire. Lumina și mișcarea ghidează așezarea încăperilor, dând fiecărui interior un sentiment de continuitate și calm.',
+        'Pentru Ștefan, calitatea unui spațiu stă în deciziile care îl modelează. Proporțiile, materialele și detaliile sunt gândite împreună, astfel încât rafinamentul să apară firesc din întreg. Interioarele lui sunt create să fie confortabile, coerente și durabile.',
+        'Lucrările biroului au fost recunoscute cu BIG SEE Interior Design Award 2026 pentru Clinica Onora și cu RAM 2026 Young Vision Award pentru Velvet. Proiectele sale au apărut și în publicații de design, printre care igloo.',
       ],
       portraitAlt: 'Ștefan Bugalete, arhitect, așezat pe o canapea într-un living cu pereți bej',
       awardsTitle: 'Premii',
@@ -170,7 +173,7 @@ export const T = {
       officesValue: 'Iași · București · la distanță',
       form: {
         name: 'Nume', email: 'Email', type: 'Tipul proiectului', message: 'Mesaj',
-        types: ['Architecture', 'Interior', 'Health', 'Altceva'], choose: 'Alege',
+        types: ['Architecture', 'Interior', 'Medical spaces', 'Altceva'], choose: 'Alege',
         send: 'Trimite',
         note: 'Mesajul pleacă din aplicația de email.',
         errName: 'Numele lipsește.', errEmail: 'Adresa de email nu e completă.', errMessage: 'Mesajul e gol.',
@@ -225,12 +228,15 @@ export const T = {
 
     about: {
       title: 'Info | Ștefan Bugalete, architect and interior designer',
-      description: 'Ștefan Bugalete is an architect and the founder of Ștefan Bugalete Architecture & Design, with offices in Iași and Bucharest.',
+      description: 'Ștefan Bugalete is an architect, interior designer and founder of Ștefan Bugalete Design Studio, specialising in residential interiors and medical clinics.',
       h1: 'Ștefan Bugalete',
       role: 'Architect and founder',
       bio: [
-        'Ștefan Bugalete is an architect and founder of the studio. For more than eight years, he has developed residential interiors across a range of contexts.',
-        'His work brings architecture, materials and everyday life into clear balance, guided by functional minimalism, honest material choices and close attention to each project.',
+        'Ștefan Bugalete is an architect, interior designer and founder of Ștefan Bugalete Design Studio, a practice specialising in residential interiors and medical clinics. With more than ten years of experience, he leads a team of architects and designers working internationally. His background in architecture and graphic design has shaped a considered approach to space, proportion and detail.',
+        'Each project begins with the people who will use it. In residential interiors, this means understanding daily routines and what makes a place feel like home. In clinics, it means balancing the comfort of patients with the practical needs of medical teams. Clear layouts, thoughtful lighting and carefully chosen materials create spaces that feel welcoming and function with ease.',
+        'His work is rooted in functional minimalism and an appreciation for the texture, depth and character of natural materials. He is drawn to surfaces that age well and gain richness through use. Light and movement guide the arrangement of rooms, giving each interior a sense of continuity and calm.',
+        'For Ștefan, the quality of a space lies in the decisions that shape it. Proportion, materials and details are considered together, allowing refinement to emerge naturally from the whole. His interiors are designed to feel comfortable, coherent and lasting.',
+        'The studio’s work has been recognised with the BIG SEE Interior Design Award 2026 for Onora Clinic and the RAM 2026 Young Vision Award for Velvet. Its projects have also been featured in design publications, including igloo.',
       ],
       portraitAlt: 'Ștefan Bugalete, architect, seated on a sofa in a living room with beige walls',
       awardsTitle: 'Awards',
@@ -255,7 +261,7 @@ export const T = {
       officesValue: 'Iași · Bucharest · remote',
       form: {
         name: 'Name', email: 'Email', type: 'Project type', message: 'Message',
-        types: ['Architecture', 'Interior', 'Health', 'Something else'], choose: 'Choose',
+        types: ['Architecture', 'Interior', 'Medical spaces', 'Something else'], choose: 'Choose',
         send: 'Send',
         note: 'The message is sent from the email app.',
         errName: 'Name is missing.', errEmail: 'The email address is incomplete.', errMessage: 'The message is empty.',
