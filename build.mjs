@@ -295,42 +295,7 @@ ${header(t, page)}
 ${footer(t, page)}`;
 }
 
-function contact(t) {
-  const c = t.contact, f = c.form, here = ROUTES.contact[t.lang];
-  const page = { path: here, alt: ROUTES.contact, title: c.title, description: c.description, nav: 'contact', type: 'ContactPage' };
-  page.ld = ld(t, page);
-  const field = (id, label, input, err, wide) => `<div class="field${wide ? ' field--wide' : ''}"><label for="${id}">${label}</label>${input}${err ? `<p class="field__err" id="${id}-err" hidden>${esc(err)}</p>` : ''}</div>`;
-  const [user, domain] = SITE.email.split('@');
-  return `${head(t, page)}
-<body class="page-contact">
-${header(t, page)}
-<main id="main">
-  <section class="ct2-head" aria-labelledby="ct-h">
-    <h1 id="ct-h" class="sr-only">${esc(t.nav.contact)} · ${esc(SITE.name)}</h1>
-    <p class="ct2-statement" data-enter>${esc(c.h1)}</p>
-    <a class="ct2-mail" href="mailto:${SITE.email}" data-enter><span class="ct2-mail__user">${esc(user)}</span><span class="ct2-mail__at">@</span><span class="ct2-mail__domain">${esc(domain)}</span>${ARROW}</a>
-  </section>
-
-  <section class="ct2-grid" aria-label="${esc(t.nav.contact)}">
-    <div class="ct2-side">
-      <ul class="ct2-topics">${c.topics.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
-      <p class="ct2-ig"><span class="label">Instagram</span><a class="ln" href="${SITE.instagram}" rel="me noopener" target="_blank">${SITE.instagramHandle}</a></p>
-    </div>
-    <form class="form ct-form ct2-form" action="mailto:${SITE.email}" method="post" enctype="text/plain" novalidate
-      data-email="${SITE.email}" data-subject="${esc(f.subject)}" data-opened="${esc(f.opened)}" data-err-one="${esc(f.errOne)}" data-err-many="${esc(f.errMany)}">
-      ${field('f-name', f.name, '<input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-err">', f.errName)}
-      ${field('f-email', f.email, '<input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="f-email-err">', f.errEmail)}
-      ${field('f-type', f.type, `<select id="f-type" name="type"><option value="">${esc(f.choose)}</option>${f.types.map((x) => `<option>${esc(x)}</option>`).join('')}</select>`, null, true)}
-      ${field('f-message', f.message, '<textarea id="f-message" name="message" rows="4" required aria-describedby="f-message-err"></textarea>', f.errMessage, true)}
-      <div class="form__foot"><p class="form__note">${esc(f.note)}</p><button class="ct-send" type="submit"><span>${esc(f.send)}</span>${ARROW}</button></div>
-      <p class="form__status" role="status" aria-live="polite"></p>
-    </form>
-  </section>
-</main>
-${footer(t, page)}`;
-}
-
-// ---------- second versions of Info and Contact, to compare (noindex, not in the menu) ----------
+// ---------- second version of Info, to compare (noindex, not in the menu) ----------
 const noindex = (html) => html.includes('name="robots"') ? html : html.replace('<link rel="canonical"', '<meta name="robots" content="noindex"><link rel="canonical"');
 
 function aboutV2(t) {
@@ -370,10 +335,11 @@ ${header(t, page)}
 ${footer(t, page)}`);
 }
 
-function contactV2(t) {
-  const c = t.contact, f = c.form, here = VARIANTS.contact[t.lang];
-  const page = { path: here, alt: VARIANTS.contact, title: c.title, description: c.description, nav: 'contact', type: 'ContactPage' };
-  page.ld = '';
+// The contact page: a photograph with the invitation on one side, the details and the form on the other.
+function contact(t) {
+  const c = t.contact, f = c.form, here = ROUTES.contact[t.lang];
+  const page = { path: here, alt: ROUTES.contact, title: c.title, description: c.description, nav: 'contact', type: 'ContactPage' };
+  page.ld = ld(t, page);
   const L = t.lang === 'ro'
     ? { write: 'Scrie direct', or: 'sau completează formularul' }
     : { write: 'Write directly', or: 'or fill in the form' };
@@ -381,7 +347,7 @@ function contactV2(t) {
   const pad = (n) => String(n).padStart(2, '0');
   let n = 0;
   const field = (id, label, input, err, wide) => `<div class="field ct3-field${wide ? ' field--wide' : ''}"><label for="${id}"><span class="ct3-n">${pad(++n)}</span>${label}</label>${input}${err ? `<p class="field__err" id="${id}-err" hidden>${esc(err)}</p>` : ''}</div>`;
-  return noindex(`${head(t, page)}
+  return `${head(t, page)}
 <body class="page-contact page-contact-v2">
 ${header(t, page)}
 <main id="main" class="ct3">
@@ -396,21 +362,19 @@ ${header(t, page)}
     <dl class="ct3-facts">
       <div><dt>${esc(L.write)}</dt><dd><a class="ln" href="mailto:${SITE.email}">${SITE.email}</a></dd></div>
       <div><dt>Instagram</dt><dd><a class="ln" href="${SITE.instagram}" rel="me noopener" target="_blank">${SITE.instagramHandle}</a></dd></div>
-      <div class="ct3-facts__wide"><dt>${esc(c.offices)}</dt><dd>${esc(c.officesValue)}</dd></div>
     </dl>
     <p class="label ct3-or">${esc(L.or)}</p>
     <form class="form ct-form ct3-form" action="mailto:${SITE.email}" method="post" enctype="text/plain" novalidate
       data-email="${SITE.email}" data-subject="${esc(f.subject)}" data-opened="${esc(f.opened)}" data-err-one="${esc(f.errOne)}" data-err-many="${esc(f.errMany)}">
       ${field('f-name', f.name, '<input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-err">', f.errName, true)}
       ${field('f-email', f.email, '<input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="f-email-err">', f.errEmail, true)}
-      ${field('f-type', f.type, `<select id="f-type" name="type"><option value="">${esc(f.choose)}</option>${f.types.map((x) => `<option>${esc(x)}</option>`).join('')}</select>`, null, true)}
       ${field('f-message', f.message, '<textarea id="f-message" name="message" rows="4" required aria-describedby="f-message-err"></textarea>', f.errMessage, true)}
       <div class="form__foot"><p class="form__note">${esc(f.note)}</p><button class="ct-send" type="submit"><span>${esc(f.send)}</span>${ARROW}</button></div>
       <p class="form__status" role="status" aria-live="polite"></p>
     </form>
   </div>
 </main>
-${footer(t, page)}`);
+${footer(t, page)}`;
 }
 
 function infinite(t, mode, asHome = false) {
@@ -477,7 +441,6 @@ for (const lang of ['en', 'ro']) {
   write(ROUTES.about[lang], about(t));
   write(ROUTES.contact[lang], contact(t));
   write(VARIANTS.about[lang], aboutV2(t));
-  write(VARIANTS.contact[lang], contactV2(t));
 }
 
 write('assets/favicon.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="90 85 620 620"><style>path{fill:#1a1815}@media (prefers-color-scheme:dark){path{fill:#eae3d8}}</style><path d="${MARK}"/></svg>`);

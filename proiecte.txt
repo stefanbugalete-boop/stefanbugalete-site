@@ -7,6 +7,7 @@
 #     Folderul trebuie partajat: Partajare > Acces general > "Oricine are linkul" > Persoană cu drept de vizualizare.
 #     Pozele apar în ordinea numelor de fișiere (01.jpg, 02.jpg …). Prima este coperta.
 #  4. Categorie: Architecture, Interior sau Health.
+#     Oraș EN: numele orașului în engleză, doar dacă diferă (de ex. București → Bucharest).
 #  5. Salvează fișierul, apoi rulează:  node import-drive.mjs
 #
 # Rândurile care încep cu # sunt comentarii și sunt ignorate.
@@ -16,11 +17,12 @@ Nume: Velvet Clinic
 Nume EN (opțional):
 Categorie: Health
 An (opțional): 2025
-Suprafață (opțional):
-Oraș (opțional): 
-Descriere: 
-Descriere EN (opțional):
-Poze: https://drive.google.com/drive/folders/1CEwHphnhyCn_Z85h8UELXuH5TGU-bFu6?usp=sharing
+Suprafață (opțional): 300 m²
+Oraș (opțional): Iași
+Oraș EN (opțional): 
+Descriere: O clinică de înfrumusețare gândită ca un refugiu. Pereții se rotunjesc, furnirul și marmura îmbracă spațiul, iar fiecare încăpere oferă intimitate: un loc protejat, privat și primitor.
+Descriere EN (opțional): A beauty clinic conceived as a refuge. Walls curve, wood veneer and marble wrap the space, and every room offers privacy: a sheltered, intimate and welcoming place.
+Poze: https://drive.google.com/drive/folders/1OkuhFYNM4QC0eoMi-D1DRJSbk7qTBjT0?usp=sharing
 
 ---
 
@@ -28,10 +30,11 @@ Nume: Onora Clinic
 Nume EN (opțional):
 Categorie: Health
 An (opțional): 2025
-Suprafață (opțional):
-Oraș (opțional): 
-Descriere: 
-Descriere EN (opțional):
+Suprafață (opțional): 200 m²
+Oraș (opțional): Iași
+Oraș EN (opțional): 
+Descriere: O clinică stomatologică în care formele curbe și organice înlocuiesc rigiditatea obișnuită a spațiilor medicale. Un interior curat și minimalist, dar cald, în care pacientul se simte în largul lui.
+Descriere EN (opțional): A dental clinic where curved, organic forms replace the usual rigidity of medical spaces. A clean, minimal interior that still feels warm, where patients are at ease.
 Poze: https://drive.google.com/drive/folders/1KD0Hyg20O2iR3Sw-i9NWMg4w2SZ7glmF?usp=sharing
 
 ---
@@ -40,10 +43,11 @@ Nume: Opera Dental
 Nume EN (opțional):
 Categorie: Health
 An (opțional): 2025
-Suprafață (opțional):
-Oraș (opțional): 
-Descriere: 
-Descriere EN (opțional):
+Suprafață (opțional): 300 m²
+Oraș (opțional): București
+Oraș EN (opțional): Bucharest
+Descriere: Clinică stomatologică în care formele curbe și organice dau ritm spațiului. Lemnul și metalul periat aramiu aduc căldură unui interior curat și minimalist.
+Descriere EN (opțional): A dental clinic where curved, organic forms set the rhythm of the space. Wood and brushed copper-toned metal bring warmth to a clean, minimal interior.
 Poze: https://drive.google.com/drive/folders/1nlAbW9LO2wSDKD-PGEPbpBc_LXjHXNdb?usp=sharing
 
 ---
@@ -52,10 +56,11 @@ Nume: Maison Peau
 Nume EN (opțional):
 Categorie: Health
 An (opțional): 2026
-Suprafață (opțional):
-Oraș (opțional): 
-Descriere: 
-Descriere EN (opțional):
+Suprafață (opțional): 200 m²
+Oraș (opțional): București
+Oraș EN (opțional): Bucharest
+Descriere: O clinică de înfrumusețare cu personalitate. Culoarea și piesele statement construiesc o experiență memorabilă încă de la intrare.
+Descriere EN (opțional): A beauty clinic with character. Colour and statement pieces shape a memorable experience from the moment you walk in.
 Poze: https://drive.google.com/drive/folders/1ym0maXDH9vYC9o7MTSLw6Gt22Y3ZxPPa?usp=sharing
 
 ---
@@ -64,10 +69,11 @@ Nume: Kalipso Events
 Nume EN (opțional):
 Categorie: Architecture
 An (opțional): 2024
-Suprafață (opțional):
-Oraș (opțional): 
-Descriere: 
-Descriere EN (opțional):
+Suprafață (opțional): 1200 m²
+Oraș (opțional): Iași
+Oraș EN (opțional): 
+Descriere: Sală de evenimente gândită în jurul peisajului. Fațadele vitrate deschid interiorul către natură și o aduc în centrul fiecărui eveniment.
+Descriere EN (opțional): An events venue designed around its landscape. Glazed façades open the interior to nature and bring it to the heart of every event.
 Poze: https://drive.google.com/drive/folders/1dBcVhvwQm6bid-I2FhlfGYfM21kSdFzW?usp=sharing
 
 ---
@@ -76,11 +82,12 @@ Nume: Casa Bucur interior
 Nume EN (opțional):
 Categorie: Architecture
 An (opțional): 2024
-Suprafață (opțional):
-Oraș (opțional): 
-Descriere: 
-Descriere EN (opțional):
-Poze: https://drive.google.com/drive/folders/1kUBOp3eCSal78njDKBW99VlacrKbUJi0?usp=sharing
+Suprafață (opțional): 600 m²
+Oraș (opțional): Suceava
+Oraș EN (opțional): 
+Descriere: Interiorul unei case de vacanță deschise către natură. Lemnul, ceramica și piatra, materiale autentice și onest folosite, creează un spațiu cald, legat de peisajul din jur.
+Descriere EN (opțional): The interior of a holiday house open to nature. Wood, ceramics and stone, authentic materials used honestly, create a warm space tied to the surrounding landscape.
+Poze: https://drive.google.com/drive/folders/1rKzZmU107AQcT-IGMzNupA30XQlzII7s?usp=sharing
 
 ---
 
@@ -88,10 +95,11 @@ Nume: Casa Bucur Exterior
 Nume EN (opțional):
 Categorie: Architecture
 An (opțional): 2024
-Suprafață (opțional):
-Oraș (opțional): 
-Descriere: 
-Descriere EN (opțional):
+Suprafață (opțional): 600 m²
+Oraș (opțional): Suceava
+Oraș EN (opțional): 
+Descriere: O casă de vacanță care se deschide către natură. Arhitectura folosește materiale autentice, lemn, ceramică și piatră, pentru a se așeza firesc în peisaj.
+Descriere EN (opțional): A holiday house that opens onto nature. Its architecture uses authentic materials, wood, ceramics and stone, to sit naturally in the landscape.
 Poze: https://drive.google.com/drive/folders/1l7acGNN2aM_UgkPdmBdZbjSdKmfov4p2?usp=sharing
 
 ---
@@ -100,11 +108,12 @@ Nume: Casa pe lac
 Nume EN (opțional):
 Categorie: Architecture
 An (opțional): 2025
-Suprafață (opțional):
-Oraș (opțional): 
-Descriere: 
-Descriere EN (opțional):
-Poze: https://drive.google.com/drive/folders/1ymxlsdUv9bZTg4DsRB-JFec7Odr-aCXo?usp=sharing
+Suprafață (opțional): 200 m²
+Oraș (opțional): Suceava
+Oraș EN (opțional): 
+Descriere: Locuință unifamilială pe un singur nivel, orientată către lac. Toate spațiile de zi se deschid spre apă, pentru o viață trăită aproape de peisaj.
+Descriere EN (opțional): A single-storey family home oriented towards the lake. The living spaces open onto the water, for a life lived close to the landscape.
+Poze: https://drive.google.com/drive/folders/1mohbsHOk6XL4eG3PWNyFwkuqye0TR7JN?usp=sharing
 
 ---
 
@@ -112,23 +121,12 @@ Nume: Rosiori Apartments
 Nume EN (opțional):
 Categorie: Architecture
 An (opțional): 2026
-Suprafață (opțional):
-Oraș (opțional): 
-Descriere: 
-Descriere EN (opțional):
+Suprafață (opțional): 1200 m²
+Oraș (opțional): Iași
+Oraș EN (opțional): 
+Descriere: Bloc boutique de apartamente în centrul Iașului. Arhitectura pornește din interior: fiecare apartament a fost gândit mai întâi funcțional, iar clădirea s-a construit în jurul lui.
+Descriere EN (opțional): A boutique apartment building in the centre of Iași. The architecture starts from within: each apartment was planned first, and the building grew around it.
 Poze: https://drive.google.com/drive/folders/1U9Sy1GDKIz3Kcy7-WYU0nAealRRuho0i?usp=sharing
-
----
-
-Nume: Casa
-Nume EN (opțional):
-Categorie: Architecture
-An (opțional): 2023
-Suprafață (opțional):
-Oraș (opțional): 
-Descriere: 
-Descriere EN (opțional):
-Poze: 
 
 ---
 
@@ -136,11 +134,12 @@ Nume: Casa M
 Nume EN (opțional):
 Categorie: Interior
 An (opțional): 2026
-Suprafață (opțional):
-Oraș (opțional): 
-Descriere: 
-Descriere EN (opțional):
-Poze: https://drive.google.com/drive/folders/1xILf83EBAp7iHBhKgXHzQk7c8xXuHkcz?dmr=1&ec=wgc-drive-hero-goto
+Suprafață (opțional): 400 m²
+Oraș (opțional): Iași
+Oraș EN (opțional): 
+Descriere: O casă pe un singur nivel, în tonuri calde și neutre. Deschiderile mari și liniile curate lasă lumina să definească fiecare spațiu.
+Descriere EN (opțional): A single-storey house in warm, neutral tones. Large openings and clean lines let light define every space.
+Poze: https://drive.google.com/drive/folders/1TfAa_Pr3FLo4DLbWZsKzc3u12bwFhqyX?usp=sharing
 
 ---
 
@@ -148,10 +147,11 @@ Nume: Penthouse R
 Nume EN (opțional):
 Categorie: Interior
 An (opțional): 2025
-Suprafață (opțional):
-Oraș (opțional): 
-Descriere: 
-Descriere EN (opțional):
+Suprafață (opțional): 120 m²
+Oraș (opțional): București
+Oraș EN (opțional): Bucharest
+Descriere: Un penthouse luminos, organizat în jurul unui living pe două niveluri, care dă întregului spațiu amploare și aer.
+Descriere EN (opțional): A bright penthouse organised around a double-height living room that gives the whole space scale and air.
 Poze: https://drive.google.com/drive/folders/1ZiQJFc-AvoDKgsUcInREWofqROEqnzN6?usp=sharing
 
 ---
@@ -160,10 +160,11 @@ Nume: Apartament Icoanei
 Nume EN (opțional):
 Categorie: Interior
 An (opțional): 2026
-Suprafață (opțional):
-Oraș (opțional): 
-Descriere: 
-Descriere EN (opțional):
+Suprafață (opțional): 150 m²
+Oraș (opțional): București
+Oraș EN (opțional): Bucharest
+Descriere: Un apartament cu funcțiunea regândită de la zero, pentru fluxuri firești de zi cu zi. Formele curbe și organice se întâlnesc cu materiale naturale precum marmura și furnirul.
+Descriere EN (opțional): An apartment replanned from the ground up for an easy daily flow. Curved, organic forms meet natural materials such as marble and wood veneer.
 Poze: https://drive.google.com/drive/folders/1f8RB89TEvERT8Qm1R86kDuDA-QYnY60L?dmr=1&ec=wgc-drive-hero-goto
 
 ---
@@ -172,10 +173,11 @@ Nume: Casa L.P.
 Nume EN (opțional):
 Categorie: Interior
 An (opțional): 2026
-Suprafață (opțional):
-Oraș (opțional): 
-Descriere: 
-Descriere EN (opțional):
+Suprafață (opțional): 500 m²
+Oraș (opțional): București
+Oraș EN (opțional): Bucharest
+Descriere: O casă contemporană cu deschideri generoase. Paleta de culori calde și estompate creează un interior liniștit, actual și ușor de locuit.
+Descriere EN (opțional): A contemporary house with generous openings. A palette of warm, muted colours makes for a calm, current interior that is easy to live in.
 Poze: https://drive.google.com/drive/folders/1Cfia5oozVWMbQiARzStCYCCHjZ8kLWHV?dmr=1&ec=wgc-drive-hero-goto
 
 ---
@@ -184,10 +186,11 @@ Nume: Casa Belbe
 Nume EN (opțional):
 Categorie: Interior
 An (opțional): 2024
-Suprafață (opțional):
-Oraș (opțional): 
-Descriere: 
-Descriere EN (opțional):
+Suprafață (opțional): 400 m²
+Oraș (opțional): Satu Mare
+Oraș EN (opțional): 
+Descriere: Interior contemporan, cu deschideri mari către exterior. Culorile calde și estompate dau spațiului echilibru și căldură.
+Descriere EN (opțional): A contemporary interior with large openings to the outside. Warm, muted colours give the space balance and warmth.
 Poze: https://drive.google.com/drive/folders/1S4L1NDfVvoEvfCXofsQHUt1hvyRe2dCz?dmr=1&ec=wgc-drive-hero-goto
 
 ---
@@ -196,10 +199,11 @@ Nume: Casa Valerie
 Nume EN (opțional):
 Categorie: Interior
 An (opțional): 2025
-Suprafață (opțional):
-Oraș (opțional): 
-Descriere: 
-Descriere EN (opțional):
+Suprafață (opțional): 250 m²
+Oraș (opțional): București
+Oraș EN (opțional): Bucharest
+Descriere: Un interior luminos și moale, în culori deschise. Formele rotunjite și profilele decorative reinterpretează eleganța neoclasică într-o cheie actuală.
+Descriere EN (opțional): A bright, soft interior in light colours. Rounded forms and decorative mouldings reinterpret neoclassical elegance in a contemporary key.
 Poze: https://drive.google.com/drive/folders/1U4W7y29zEalMl052rEvUHyO7SwkZcqzE?dmr=1&ec=wgc-drive-hero-goto
 
 ---
@@ -208,10 +212,11 @@ Nume: Apartment M.
 Nume EN (opțional):
 Categorie: Interior
 An (opțional): 2024
-Suprafață (opțional):
-Oraș (opțional): 
-Descriere: 
-Descriere EN (opțional):
+Suprafață (opțional): 80 m²
+Oraș (opțional): Iași
+Oraș EN (opțional): 
+Descriere: Un apartament renovat, în care profilele decorative de inspirație neoclasică dau caracter și rafinament spațiului.
+Descriere EN (opțional): A renovated apartment where neoclassical decorative mouldings bring character and refinement to the space.
 Poze: https://drive.google.com/drive/folders/1BJZikUI0TgbJibn2wVsaIVF-1yqPq7Ep?dmr=1&ec=wgc-drive-hero-goto
 
 ---
@@ -220,10 +225,11 @@ Nume: Casa V.
 Nume EN (opțional):
 Categorie: Interior
 An (opțional): 2024
-Suprafață (opțional):
-Oraș (opțional): 
-Descriere: 
-Descriere EN (opțional):
+Suprafață (opțional): 300 m²
+Oraș (opțional): Suceava
+Oraș EN (opțional): 
+Descriere: Casă cu arhitectură modernă, gândită pentru o familie de șase persoane. Interiorul, în culori estompate, îmbină confortul zilnic cu un design atent.
+Descriere EN (opțional): A modern house designed for a family of six. Its interior, in muted colours, combines everyday comfort with careful design.
 Poze: https://drive.google.com/drive/folders/1-s0TkNsXstiWTc19wNcCEIoaZ0x3cu5q?dmr=1&ec=wgc-drive-hero-goto
 
 ---
@@ -232,11 +238,12 @@ Nume: Mountain retreat
 Nume EN (opțional):
 Categorie: Interior
 An (opțional): 2024
-Suprafață (opțional):
-Oraș (opțional): 
-Descriere: 
-Descriere EN (opțional):
-Poze: https://drive.google.com/drive/folders/10-Ld7bAkS3C6Kdr39MxCrkigwfhBnjr-?dmr=1&ec=wgc-drive-hero-goto
+Suprafață (opțional): 200 m²
+Oraș (opțional): Bușteni
+Oraș EN (opțional): 
+Descriere: Un refugiu la munte, cu spații larg vitrate care aduc peisajul în casă. Interiorul preia tema muntelui și o traduce într-un limbaj contemporan.
+Descriere EN (opțional): A mountain retreat whose generously glazed rooms bring the landscape indoors. The interior takes up the mountain theme and translates it into a contemporary language.
+Poze: https://drive.google.com/drive/folders/18GZA96VcoweK6yG3RzF3FRyCA6ESyMrW?usp=sharing
 
 ---
 
@@ -244,10 +251,11 @@ Nume: Apartament I.
 Nume EN (opțional):
 Categorie: Interior
 An (opțional): 2025
-Suprafață (opțional):
-Oraș (opțional): 
-Descriere: 
-Descriere EN (opțional):
+Suprafață (opțional): 70 m²
+Oraș (opțional): Oradea
+Oraș EN (opțional): 
+Descriere: Un apartament modern și actual, gândit pentru un cuplu tânăr și pentru ritmul vieții lor de zi cu zi.
+Descriere EN (opțional): A modern, contemporary apartment designed for a young couple and the rhythm of their daily life.
 Poze: https://drive.google.com/drive/folders/16jyk8AtnfJnXVEvm30VvJMInZRqW9-kG?dmr=1&ec=wgc-drive-hero-goto
 
 ---
@@ -256,22 +264,24 @@ Nume: Apartamente V.
 Nume EN (opțional):
 Categorie: Interior
 An (opțional): 2022
-Suprafață (opțional):
-Oraș (opțional): 
-Descriere: 
-Descriere EN (opțional):
-Poze: https://drive.google.com/drive/folders/1SIBt83h6tSVUBSoZN63HdrpZOCfdUo-j?dmr=1&ec=wgc-drive-hero-goto
+Suprafață (opțional): 80 m²
+Oraș (opțional): Iași
+Oraș EN (opțional): 
+Descriere: Un apartament modern pentru un cuplu tânăr, cu un design actual și spații gândite pentru viața de zi cu zi.
+Descriere EN (opțional): A modern apartment for a young couple, with a contemporary design and spaces planned for everyday life.
+Poze: https://drive.google.com/drive/folders/1V0iMlnRHGkc2apipRfejjOCMtaFE6F2w?usp=sharing
 
 ---
 
-Nume: Casa Voin
+Nume: Casa T.
 Nume EN (opțional):
 Categorie: Interior
 An (opțional): 2023
-Suprafață (opțional):
-Oraș (opțional): 
-Descriere: 
-Descriere EN (opțional):
+Suprafață (opțional): 250 m²
+Oraș (opțional): Timișoara
+Oraș EN (opțional): 
+Descriere: Casă cu arhitectură modernă pentru o familie. Bucătăria, zona de dining și livingul se întâlnesc într-un singur spațiu deschis, în culori estompate.
+Descriere EN (opțional): A modern house for a family. Kitchen, dining and living come together in one open space, in muted colours.
 Poze: https://drive.google.com/drive/folders/1hXw9dAqvrCsZAwj2K7PiiwuQLl2akd7t?dmr=1&ec=wgc-drive-hero-goto
 
 ---
@@ -280,11 +290,12 @@ Nume: Apartament D.U.
 Nume EN (opțional):
 Categorie: Interior
 An (opțional): 2024
-Suprafață (opțional):
-Oraș (opțional): 
-Descriere: 
-Descriere EN (opțional):
-Poze: https://drive.google.com/drive/folders/1bvt5iVXnBUgwldJPy2_LxjactdQxwvXS?dmr=1&ec=wgc-drive-hero-goto
+Suprafață (opțional): 75 m²
+Oraș (opțional): Oradea
+Oraș EN (opțional): 
+Descriere: Un apartament de familie cu linii moderne și curate. Gama de culori închise dă spațiului profunzime și o atmosferă intimă.
+Descriere EN (opțional): A family apartment with clean, modern lines. A palette of dark colours gives the space depth and an intimate atmosphere.
+Poze: https://drive.google.com/drive/folders/1a836z2v4P-uvyxQKqUrnvVxdEWi2kGv8?usp=sharing
 
 ---
 
@@ -292,11 +303,12 @@ Nume: Cannfield Gardens
 Nume EN (opțional):
 Categorie: Interior
 An (opțional): 2023
-Suprafață (opțional):
-Oraș (opțional): 
-Descriere: 
-Descriere EN (opțional):
-Poze: 
+Suprafață (opțional): 110 m²
+Oraș (opțional): Londra
+Oraș EN (opțional): London
+Descriere: Un apartament de familie în Londra, în care rafinamentul neoclasic se întâlnește cu piese statement alese cu atenție.
+Descriere EN (opțional): A family apartment in London, where neoclassical refinement meets carefully chosen statement pieces.
+Poze: https://drive.google.com/drive/folders/1tJtErsGe5uLSTmnwbSx0_faml54DFivH?usp=sharing
 
 ---
 
@@ -304,10 +316,11 @@ Nume: Casa H.
 Nume EN (opțional):
 Categorie: Interior
 An (opțional): 2023
-Suprafață (opțional):
-Oraș (opțional): 
-Descriere: 
-Descriere EN (opțional):
+Suprafață (opțional): 250 m²
+Oraș (opțional): Huși
+Oraș EN (opțional): 
+Descriere: Casă cu arhitectură modernă, gândită pentru o familie de patru persoane. Interiorul, în culori neutre, pune accent pe un design atent și ușor de trăit.
+Descriere EN (opțional): A modern house designed for a family of four. Its interior, in neutral colours, focuses on careful design that is easy to live with.
 Poze: https://drive.google.com/drive/folders/1788l_E30ayZ-LOgK0qDwgdxBuM6u1GOY?dmr=1&ec=wgc-drive-hero-goto
 
 ---
@@ -316,10 +329,11 @@ Nume: Penthouse D.
 Nume EN (opțional):
 Categorie: Interior
 An (opțional): 2024
-Suprafață (opțional):
-Oraș (opțional): 
-Descriere: 
-Descriere EN (opțional):
+Suprafață (opțional): 400 m²
+Oraș (opțional): București
+Oraș EN (opțional): Bucharest
+Descriere: Un penthouse cu o notă de eleganță. Culorile îndrăznețe și piesele statement dau fiecărei încăperi personalitate.
+Descriere EN (opțional): A penthouse with a touch of elegance. Bold colours and statement pieces give every room its own personality.
 Poze: https://drive.google.com/drive/folders/1H3fH5etSbeGJ0GM8oNvDGEfjejzx-UqS?dmr=1&ec=wgc-drive-hero-goto
 
 ---
@@ -328,10 +342,11 @@ Nume: Penthouse Constanta
 Nume EN (opțional):
 Categorie: Interior
 An (opțional): 2024
-Suprafață (opțional):
-Oraș (opțional): 
-Descriere: 
-Descriere EN (opțional):
+Suprafață (opțional): 250 m²
+Oraș (opțional): Constanța
+Oraș EN (opțional): 
+Descriere: Penthouse cu o notă de eleganță, în care culorile îndrăznețe și piesele statement construiesc un interior cu personalitate.
+Descriere EN (opțional): A penthouse with a touch of elegance, where bold colours and statement pieces build an interior full of character.
 Poze: https://drive.google.com/drive/folders/1I5TIL5lxDNmURni4mIm34t5SBjGiUbZE?dmr=1&ec=wgc-drive-hero-goto
 
 ---
@@ -340,32 +355,22 @@ Nume: Ghiuzan
 Nume EN (opțional):
 Categorie: Interior
 An (opțional): 2025
-Suprafață (opțional):
-Oraș (opțional): 
-Descriere: 
-Descriere EN (opțional):
-Poze: https://drive.google.com/drive/folders/18Y8YvyUScPOZBvN_itMFUvJznlUA5bSW?dmr=1&ec=wgc-drive-hero-goto
+Suprafață (opțional): 250 m²
+Oraș (opțional): Roman
+Oraș EN (opțional): 
+Descriere: Casă pentru o familie de patru persoane, organizată în jurul unui living deschis. Diningul ocupă centrul atenției, iar zonele de relaxare, de citit și lounge completează viața de zi cu zi.
+Descriere EN (opțional): A house for a family of four, organised around an open-plan living area. The dining space takes centre stage, while reading and lounge corners round out everyday life.
+Poze: https://drive.google.com/drive/folders/12fOnygvv2yZfKeQJorPlh-5yJIJV-Wsb?usp=sharing
 
 ---
 
-Nume: Luta Breazu
+Nume: Casa Breazu
 Nume EN (opțional):
 Categorie: Interior
 An (opțional): 2025
-Suprafață (opțional):
-Oraș (opțional): 
-Descriere: 
-Descriere EN (opțional):
+Suprafață (opțional): 600 m²
+Oraș (opțional): Iași
+Oraș EN (opțional): 
+Descriere: O casă pe trei niveluri, cu forme moderne, living generos, mai multe dormitoare și o zonă de cinema.
+Descriere EN (opțional): A three-storey house with modern forms, a generous living room, several bedrooms and a home cinema.
 Poze: https://drive.google.com/drive/folders/1X-pUsjzqwiva8nthSm7tVS6mxrP9YC4e?dmr=1&ec=wgc-drive-hero-goto
-
----
-
-Nume: Apartament K.
-Nume EN (opțional):
-Categorie: Interior
-An (opțional): 2022
-Suprafață (opțional):
-Oraș (opțional): 
-Descriere: 
-Descriere EN (opțional):
-Poze: 

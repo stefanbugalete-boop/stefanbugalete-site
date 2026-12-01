@@ -13,10 +13,9 @@ export const SITE = {
   brand: 'Ștefan Bugalete Architecture & Design',
 };
 
-// Alternative versions of the Info and Contact pages, to compare. Not in the menu, not indexed, not in the sitemap.
+// Alternative version of the Info page, to compare. Not in the menu, not indexed, not in the sitemap.
 export const VARIANTS = {
   about:   { ro: '/ro/info/v2/',    en: '/info/v2/' },
-  contact: { ro: '/ro/contact/v2/', en: '/contact/v2/' },
 };
 
 export const ROUTES = {

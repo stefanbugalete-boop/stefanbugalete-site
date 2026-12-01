@@ -24,7 +24,7 @@ const MAX_PER_PROJECT = 20;
 // ---------- 1. read proiecte.txt ----------
 const FIELDS = {
   'nume': 'title_ro', 'nume en': 'title_en', 'categorie': 'category', 'an': 'year',
-  'suprafață': 'area', 'suprafata': 'area', 'oraș': 'place', 'oras': 'place',
+  'suprafață': 'area', 'suprafata': 'area', 'oraș': 'place', 'oras': 'place', 'oraș en': 'place_en', 'oras en': 'place_en',
   'descriere': 'summary_ro', 'descriere en': 'summary_en', 'poze': 'folder',
 };
 function parseProjects(text) {
@@ -74,18 +74,27 @@ async function readFolder(id) {
   return { files: files.sort(byName), dirs: dirs.sort(byName) };
 }
 const spread = (list, n) => list.length <= n ? list : Array.from({ length: n }, (_, k) => list[Math.floor((k * list.length) / n)]);
+// The photo named 1 (1.jpg, 01.png, "1 living.jpg"…) is the cover: it always comes first.
+const isCover = (f) => /^0*1(?!\d)/.test(f.name);
+const coverFirst = (list) => { const k = list.findIndex(isCover); return k > 0 ? [list[k], ...list.slice(0, k), ...list.slice(k + 1)] : list; };
 async function listFolder(id, max) {
+  const picked = await pickFromFolder(id, max);
+  return coverFirst(picked);
+}
+async function pickFromFolder(id, max) {
   const { files, dirs } = await readFolder(id);
   if (files.length || !dirs.length) {
     if (!files.length) throw new Error(`Nu am găsit poze în folderul ${id}. Este partajat cu „Oricine are linkul”?`);
-    return files.slice(0, max);
+    return coverFirst(files).slice(0, max);
   }
   const groups = (await Promise.all(dirs.map(async (d) => (await readFolder(d.id)).files))).filter((g) => g.length);
   if (!groups.length) throw new Error(`Nu am găsit poze în subfolderele folderului ${id}.`);
   const total = groups.reduce((s, g) => s + g.length, 0);
   const share = groups.map((g) => Math.max(1, Math.round((g.length / total) * max)));
   while (share.reduce((a, b) => a + b, 0) > max) share[share.indexOf(Math.max(...share))]--;
-  return groups.flatMap((g, k) => spread(g, share[k]));
+  const cover = groups.flat().find(isCover);
+  const picked = groups.flatMap((g, k) => spread(g, share[k]));
+  return cover && !picked.includes(cover) ? [cover, ...picked.slice(0, max - 1)] : picked;
 }
 
 async function download(fileId, dest) {
@@ -168,7 +177,7 @@ for (const it of items) {
       title: { ro: it.title_ro, en: it.title_en || it.title_ro },
       summary: { ro: it.summary_ro || '', en: it.summary_en || '' },
       year: it.year || '', area: it.area || '',
-      place: it.place ? { ro: it.place, en: it.place } : '',
+      place: it.place ? { ro: it.place, en: it.place_en || it.place } : '',
       images: names,
     });
     console.log(`${names.length} poze`);
