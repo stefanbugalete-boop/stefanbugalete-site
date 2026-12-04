@@ -152,11 +152,11 @@ export const T = {
 
     about: {
       title: 'Info | Ștefan Bugalete, arhitect și designer de interior',
-      description: 'Ștefan Bugalete este arhitect, designer de interior și fondatorul Ștefan Bugalete Design Studio, specializat în interioare rezidențiale și clinici medicale.',
+      description: 'Ștefan Bugalete este arhitect, designer de interior și fondatorul Ștefan Bugalete Design Studio, specializat în arhitectură rezidențială, interioare și spații medicale.',
       h1: 'Ștefan Bugalete',
       role: 'Arhitect și fondator',
       bio: [
-        'Ștefan Bugalete este arhitect, designer de interior și fondatorul Ștefan Bugalete Design Studio, specializat în interioare rezidențiale și clinici medicale. Cu peste zece ani de experiență, conduce o echipă de arhitecți și designeri care lucrează la nivel internațional.',
+        'Ștefan Bugalete este arhitect, designer de interior și fondatorul studioului care îi poartă numele, specializat în arhitectură rezidențială, interioare și spații medicale. Cu peste zece ani de experiență, conduce o echipă de arhitecți și designeri care lucrează la nivel internațional.',
         'Abordarea lui îmbină minimalismul funcțional cu o sensibilitate pentru proporții, lumină și materiale naturale. Fiecare proiect este gândit în jurul oamenilor care îl folosesc, pentru spații care se simt calme, confortabile și atent construite.',
         'Lucrările biroului au primit BIG SEE Interior Design Award 2026 pentru Clinica Onora și RAM 2026 Young Vision Award pentru Velvet și au apărut în publicații de design, printre care igloo.',
       ],
@@ -239,11 +239,11 @@ export const T = {
 
     about: {
       title: 'Info | Ștefan Bugalete, architect and interior designer',
-      description: 'Ștefan Bugalete is an architect, interior designer and founder of Ștefan Bugalete Design Studio, specialising in residential interiors and medical clinics.',
+      description: 'Ștefan Bugalete is an architect, interior designer and founder of Ștefan Bugalete Design Studio, specialising in residential architecture, interiors and medical spaces.',
       h1: 'Ștefan Bugalete',
       role: 'Architect and founder',
       bio: [
-        'Ștefan Bugalete is an architect, interior designer and founder of Ștefan Bugalete Design Studio, specialising in residential interiors and medical clinics. With more than ten years of experience, he leads a team of architects and designers working internationally.',
+        'Ștefan Bugalete is an architect, interior designer and founder of the studio of the same name, specialising in residential architecture, interiors and medical spaces. With more than ten years of experience, he leads a team of architects and designers working internationally.',
         'His approach combines functional minimalism with a sensitivity to proportion, light and natural materials. Each project is shaped around the people who use it, creating spaces that feel calm, comfortable and considered.',
         'The studio’s work has received the BIG SEE Interior Design Award 2026 for Onora Clinic and the RAM 2026 Young Vision Award for Velvet, and has been featured in design publications, including igloo.',
       ],
