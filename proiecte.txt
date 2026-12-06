@@ -80,7 +80,7 @@ Poze: https://drive.google.com/drive/folders/1dBcVhvwQm6bid-I2FhlfGYfM21kSdFzW?u
 
 Nume: Casa Bucur interior
 Nume EN (opțional): Bucur House, Interior
-Categorie: Architecture
+Categorie: Interior
 An (opțional): 2024
 Suprafață (opțional): 600 m²
 Oraș (opțional): Suceava
